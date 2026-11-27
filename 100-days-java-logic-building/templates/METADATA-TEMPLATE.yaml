@@ -1,0 +1,28 @@
+id: JAVA100-DXXX-PXX
+title: "Problem title"
+day: 1
+problem_number: 1
+language: Java
+difficulty: Easy
+
+primary_topic:
+  - "Primary topic"
+
+subtopics:
+  - "Subtopic"
+
+concepts:
+  - "Concept"
+
+prerequisites:
+  - "Prerequisite"
+
+problem_type:
+  - "Mathematical Reasoning"
+
+platforms:
+  - "Standalone Java"
+
+related_problem_ids: []
+
+status: Draft

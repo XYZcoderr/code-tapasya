@@ -1,0 +1,52 @@
+problem_id: JAVA100-D001-P01
+title: "The Kingdom's Number Oracle"
+day: 1
+phase: 1
+phase_name: "Logic Foundations: Learn to Think Before You Code"
+topic: "Conditions and Decisions"
+role: "primary"
+difficulty: "beginner"
+status: "reviewed"
+language: "Java"
+input:
+  count: 1
+  type: "32-bit signed integer"
+output:
+  type: "single status word"
+  allowed_values:
+    - "SURPLUS"
+    - "SHORTFALL"
+    - "BALANCED"
+constraints:
+  netChange:
+    minimum: -1000000000
+    maximum: 1000000000
+concepts:
+  - "if-else"
+  - "relational operators"
+  - "mutually exclusive conditions"
+  - "complete input coverage"
+  - "boundary-value reasoning"
+  - "decision modeling"
+complexity:
+  time: "O(1)"
+  auxiliary_space: "O(1)"
+prerequisites:
+  - "Java program structure"
+  - "Reading an integer with Scanner"
+  - "Integer comparison"
+learning_outcomes:
+  - "Translate a story into precise input and output rules"
+  - "Identify mutually exclusive categories"
+  - "Check whether cases cover the complete input space"
+  - "Handle zero as a separate boundary case"
+  - "Trace an if-else chain manually"
+files:
+  - "1-question.md"
+  - "2-solution.md"
+  - "3-explanation.md"
+  - "4-dry-run.md"
+  - "5-related-questions.md"
+  - "6-tests.md"
+  - "7-metadata.yaml"
+  - "Main.java"

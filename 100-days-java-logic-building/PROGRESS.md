@@ -1,0 +1,43 @@
+# Challenge Progress
+
+**Target:** 100 days · 2 problems per day · 200 planned problems
+
+Legend:
+- `[ ]` Not started
+- `[/]` In progress
+- `[x]` Published and reviewed
+
+## Day-wise tracker
+
+| Day | Theme | Problem 01 | Problem 02 | Day status |
+|---:|---|---|---|---|
+| 01 | Logic foundations | [x] The Kingdom's Number Oracle | [x] The Royal Eligibility Gate | Published |
+| 02 | Conditional logic | [ ] | [ ] | Not started |
+| 03 | Divisibility | [ ] | [ ] | Not started |
+| 04 | Comparison logic | [ ] | [ ] | Not started |
+| 05 | Boolean reasoning | [ ] | [ ] | Not started |
+| 06 | Boundary conditions | [ ] | [ ] | Not started |
+| 07 | Piecewise logic | [ ] | [ ] | Not started |
+| 08 | Logical classification | [ ] | [ ] | Not started |
+| 09 | Decision trees | [ ] | [ ] | Not started |
+| 10 | Combined reasoning | [ ] | [ ] | Not started |
+| 11–20 | Loops and pattern intelligence | [ ] | [ ] | Not started |
+| 21–30 | Number theory | [ ] | [ ] | Not started |
+| 31–40 | Enumeration and search | [ ] | [ ] | Not started |
+| 41–50 | Mathematical problem solving | [ ] | [ ] | Not started |
+| 51–60 | Simulation and state | [ ] | [ ] | Not started |
+| 61–70 | Combinatorics and counting | [ ] | [ ] | Not started |
+| 71–80 | Algorithmic thinking | [ ] | [ ] | Not started |
+| 81–90 | Advanced logic challenges | [ ] | [ ] | Not started |
+| 91–100 | AI-era problem solving | [ ] | [ ] | Not started |
+
+## Publication totals
+
+Update these numbers when problems are actually published and reviewed.
+
+- Days published: 1 / 100
+- Problems published: 2 / 200
+- Problems reviewed: 2 / 200
+- Current active day: Day 01
+
+> Day 01's two problem sets have been reviewed, compiled, and checked against their documented test cases.

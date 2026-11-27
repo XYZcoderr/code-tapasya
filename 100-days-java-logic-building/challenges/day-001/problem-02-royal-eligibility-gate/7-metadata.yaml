@@ -1,0 +1,66 @@
+problem_id: JAVA100-D001-P02
+title: "The Royal Eligibility Gate"
+day: 1
+phase: 1
+phase_name: "Logic Foundations: Learn to Think Before You Code"
+topic: "Conditions and Decisions"
+role: "challenge_extension"
+difficulty: "beginner"
+status: "reviewed"
+language: "Java"
+input:
+  count: 3
+  order:
+    - "registrationNumber"
+    - "lowerLimit"
+    - "upperLimit"
+  type: "32-bit signed integers"
+output:
+  type: "single status word"
+  allowed_values:
+    - "ELIGIBLE"
+    - "BELOW_RANGE"
+    - "ABOVE_RANGE"
+constraints:
+  registrationNumber:
+    minimum: -1000000000
+    maximum: 1000000000
+  lowerLimit:
+    minimum: -1000000000
+    maximum: 1000000000
+  upperLimit:
+    minimum: -1000000000
+    maximum: 1000000000
+  interval:
+    rule: "lowerLimit <= upperLimit"
+concepts:
+  - "if-else"
+  - "relational operators"
+  - "inclusive intervals"
+  - "strict versus non-strict comparisons"
+  - "logical AND"
+  - "boundary-value reasoning"
+  - "reasoning by elimination"
+complexity:
+  time: "O(1)"
+  auxiliary_space: "O(1)"
+prerequisites:
+  - "Java program structure"
+  - "Reading integers with Scanner"
+  - "if-else"
+  - "Relational operators"
+learning_outcomes:
+  - "Interpret whether interval endpoints are included"
+  - "Distinguish < from <= and > from >="
+  - "Classify a value below, inside, or above an interval"
+  - "Use constraints to understand valid input assumptions"
+  - "Design tests for exact boundaries and adjacent values"
+files:
+  - "1-question.md"
+  - "2-solution.md"
+  - "3-explanation.md"
+  - "4-dry-run.md"
+  - "5-related-questions.md"
+  - "6-tests.md"
+  - "7-metadata.yaml"
+  - "Main.java"
