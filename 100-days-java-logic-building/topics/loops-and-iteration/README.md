@@ -6,11 +6,14 @@ Repeated execution, counters, traversal, and loop-based processing.
 
 | Problem | Day / note |
 |---|---|
-| [The Kingdom's Number Oracle](../../challenges/day-001/problem-01-The-Kingdom's-Number-Oracle/1-question.md) | Day 01 · Conditional classification; no loop required |
+| [The Calendar Cartographer's Ledger](../../challenges/day-002/problem-02-calendar-cartographers-ledger/1-question.md) | Day 02 · Inclusive range traversal and conditional counting |
 
 ## Concepts to explore
 
-Add concepts here as relevant problems are published.
+- `for` loops over inclusive integer ranges
+- Counters and accumulation
+- Off-by-one errors at loop boundaries
+- Loop invariants
 
 ## Prerequisites
 

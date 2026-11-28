@@ -1,0 +1,66 @@
+problem_id: JAVA100-D002-P02
+title: "The Calendar Cartographer's Ledger"
+day: 2
+phase: 1
+phase_name: "Logic Foundations: Learn to Think Before You Code"
+topic: "Multiple Conditions"
+role: "challenge_extension"
+difficulty: "beginner"
+status: "reviewed"
+language: "Java"
+calendar_rule: "Gregorian"
+input:
+  count: 2
+  order: ["startYear", "endYear"]
+  type: "positive integer years"
+output:
+  type: "non-negative integer count"
+constraints:
+  startYear:
+    minimum: 1
+    maximum: 100000
+  endYear:
+    minimum: 1
+    maximum: 100000
+  range:
+    rule: "startYear <= endYear"
+    endpoints: "inclusive"
+concepts:
+  - "modulo operator"
+  - "divisibility"
+  - "logical AND"
+  - "logical OR"
+  - "Boolean methods"
+  - "for loops"
+  - "inclusive loop boundaries"
+  - "counters"
+  - "accumulation"
+  - "loop invariants"
+  - "time complexity"
+complexity:
+  time: "O(N), where N = endYear - startYear + 1"
+  auxiliary_space: "O(1)"
+prerequisites:
+  - "Java program structure"
+  - "Scanner input"
+  - "Modulo and divisibility"
+  - "if-else"
+  - "Logical AND and OR"
+  - "Basic for loops"
+learning_outcomes:
+  - "Reuse a decision rule across a range"
+  - "Traverse an inclusive integer interval"
+  - "Maintain a counter based on a Boolean condition"
+  - "Handle single-element ranges"
+  - "Explain why every year is visited exactly once"
+  - "Analyze iteration cost"
+  - "Recognize when a mathematical formula may be preferable"
+files:
+  - "1-question.md"
+  - "2-solution.md"
+  - "3-explanation.md"
+  - "4-dry-run.md"
+  - "5-related-questions.md"
+  - "6-tests.md"
+  - "7-metadata.yaml"
+  - "Main.java"

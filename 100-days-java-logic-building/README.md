@@ -18,7 +18,7 @@ This is **not a conventional Data Structures and Algorithms challenge**. The cur
 - **Secondary discovery:** Topic-wise indexes
 - **Solutions:** Standalone Java programs using `Main`
 - **Progress tracking:** GitHub Markdown checklists and progress files
-- **Current publication:** Day 01 — *The Kingdom's Number Oracle* and *The Royal Eligibility Gate*
+- **Current publication:** Day 02 — *The Skywatcher's Missing Day* and *The Calendar Cartographer's Ledger*
 
 ## The learning framework
 
@@ -47,7 +47,8 @@ Every problem should encourage learners to:
 | Day | Theme | Problem 01 | Problem 02 | Status |
 |---|---|---|---|---|
 | [Day 01](challenges/day-001/README.md) | Logic foundations | [The Kingdom's Number Oracle](challenges/day-001/problem-01-The-Kingdom's-Number-Oracle/1-question.md) | [The Royal Eligibility Gate](challenges/day-001/problem-02-royal-eligibility-gate/1-question.md) | Published |
-| Day 02–100 | See [Roadmap](ROADMAP.md) | To be added | To be added | Not started |
+| [Day 02](challenges/day-002/README.md) | Multiple conditions and range counting | [The Skywatcher's Missing Day](challenges/day-002/problem-01-skywatchers-missing-day/1-question.md) | [The Calendar Cartographer's Ledger](challenges/day-002/problem-02-calendar-cartographers-ledger/1-question.md) | Published |
+| Day 03–100 | See [Roadmap](ROADMAP.md) | To be added | To be added | Not started |
 
 ## Topic index
 
@@ -82,7 +83,7 @@ PROGRESS.md          GitHub-based progress tracker
 - The repository is public. Questions and solutions are both included.
 - Solutions are standalone Java programs. Platform-specific adapters are outside the initial scope.
 - No LeetCode, Codeforces, or other platform mapping is implied unless an exact related problem is verified and documented.
-- Day 01's two problem sets have been reviewed and published.
+- Day 01 and Day 02 have been reviewed and published.
 
 ## Suggested Java version
 

@@ -53,10 +53,10 @@ Translate a short rule into precise conditions, then verify every branch with re
 ## Completion checklist
 
 - [x] Read both problem statements.
-- [ ] Attempt each problem before opening its solution.
-- [ ] Trace each solution with the supplied dry runs.
+- [x] Attempt each problem before opening its solution.
+- [x] Trace each solution with the supplied dry runs.
 - [x] Compile and run the Java programs against the test cases.
-- [ ] Try the optional related practice questions.
+- [x] Try the optional related practice questions.
 
 ---
 

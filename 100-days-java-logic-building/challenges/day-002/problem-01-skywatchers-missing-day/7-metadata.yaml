@@ -1,0 +1,56 @@
+problem_id: JAVA100-D002-P01
+title: "The Skywatcher's Missing Day"
+day: 2
+phase: 1
+phase_name: "Logic Foundations: Learn to Think Before You Code"
+topic: "Multiple Conditions"
+role: "primary"
+difficulty: "beginner"
+status: "reviewed"
+language: "Java"
+calendar_rule: "Gregorian"
+input:
+  count: 1
+  type: "positive integer year"
+output:
+  type: "single classification word"
+  allowed_values: ["LEAP_YEAR", "COMMON_YEAR"]
+constraints:
+  year:
+    minimum: 1
+    maximum: 100000
+concepts:
+  - "modulo operator"
+  - "divisibility"
+  - "logical AND"
+  - "logical OR"
+  - "Boolean expressions"
+  - "multiple conditions"
+  - "exception handling"
+  - "decision-tree ordering"
+  - "truth tables"
+complexity:
+  time: "O(1)"
+  auxiliary_space: "O(1)"
+prerequisites:
+  - "Java program structure"
+  - "Scanner input"
+  - "Integer arithmetic"
+  - "Relational operators"
+  - "Basic if-else"
+learning_outcomes:
+  - "Translate a rule with exceptions into Boolean logic"
+  - "Use modulo to test divisibility"
+  - "Combine conditions using AND and OR"
+  - "Handle century-year exceptions"
+  - "Explain decision-tree ordering"
+  - "Design tests for incomplete implementations"
+files:
+  - "1-question.md"
+  - "2-solution.md"
+  - "3-explanation.md"
+  - "4-dry-run.md"
+  - "5-related-questions.md"
+  - "6-tests.md"
+  - "7-metadata.yaml"
+  - "Main.java"

@@ -8,10 +8,15 @@ Decision-making, Boolean expressions, classification, and rule-based processing.
 |---|---|
 | [The Kingdom's Number Oracle](../../challenges/day-001/problem-01-The-Kingdom's-Number-Oracle/1-question.md) | Day 01 · Sign classification |
 | [The Royal Eligibility Gate](../../challenges/day-001/problem-02-royal-eligibility-gate/1-question.md) | Day 01 · Inclusive intervals |
+| [The Skywatcher's Missing Day](../../challenges/day-002/problem-01-skywatchers-missing-day/1-question.md) | Day 02 · Boolean rules with exceptions |
+| [The Calendar Cartographer's Ledger](../../challenges/day-002/problem-02-calendar-cartographers-ledger/1-question.md) | Day 02 · Reusing a Boolean rule while counting |
 
 ## Concepts to explore
 
-Add concepts here as relevant problems are published.
+- Relational operators and `if-else` chains
+- Logical AND (`&&`), OR (`||`), and parentheses
+- Mutually exclusive cases and exception precedence
+- Boundary-value testing
 
 ## Prerequisites
 

@@ -12,7 +12,7 @@ Legend:
 | Day | Theme | Problem 01 | Problem 02 | Day status |
 |---:|---|---|---|---|
 | 01 | Logic foundations | [x] The Kingdom's Number Oracle | [x] The Royal Eligibility Gate | Published |
-| 02 | Conditional logic | [ ] | [ ] | Not started |
+| 02 | Multiple conditions and range counting | [x] The Skywatcher's Missing Day | [x] The Calendar Cartographer's Ledger | Published |
 | 03 | Divisibility | [ ] | [ ] | Not started |
 | 04 | Comparison logic | [ ] | [ ] | Not started |
 | 05 | Boolean reasoning | [ ] | [ ] | Not started |
@@ -35,9 +35,9 @@ Legend:
 
 Update these numbers when problems are actually published and reviewed.
 
-- Days published: 1 / 100
-- Problems published: 2 / 200
-- Problems reviewed: 2 / 200
-- Current active day: Day 01
+- Days published: 2 / 100
+- Problems published: 4 / 200
+- Problems reviewed: 4 / 200
+- Current active day: Day 02
 
-> Day 01's two problem sets have been reviewed, compiled, and checked against their documented test cases.
+> Day 01 and Day 02 have been reviewed. Day 02's two Java programs compile successfully and pass all 25 documented test cases.
