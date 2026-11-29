@@ -1,0 +1,32 @@
+id: JAVA100-D010-P01
+day: 10
+day_topic: Combined Reasoning
+title: The Orion Relief Network's Emergency Dispatch
+difficulty: Beginner to Intermediate
+language: Java
+input_type: Standard Input
+output_type: Standard Output
+concepts:
+  - range validation
+  - inclusive boundaries
+  - ordered decision trees
+  - Boolean AND
+  - Boolean OR
+  - priority rules
+  - combined conditions
+  - boundary-value testing
+constraints:
+  emergency_level:
+    minimum: -10
+    maximum: 10
+  depot_available:
+    allowed: [0, 1]
+  flood_risk:
+    allowed: [0, 1]
+  priority_pass:
+    allowed: [0, 1]
+time_complexity: O(1)
+auxiliary_space_complexity: O(1)
+solution_file: 2-solution.md
+source_file: Main.java
+status: ready_for_review

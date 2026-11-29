@@ -24,6 +24,8 @@ Decision-making, Boolean expressions, classification, and rule-based processing.
 | [The Kingdom of Veloria's Citizen Records](../../challenges/day-008/problem-02-kingdom-of-veloria-citizen-records/1-question.md) | Day 08 · Four-category ordered classification |
 | [The Moonbase Rover's Mission Decision Tree](../../challenges/day-009/problem-01-moonbase-rover/1-question.md) | Day 09 · Priority-ordered nested decision tree |
 | [The Skyport's Autonomous Baggage Routing System](../../challenges/day-009/problem-02-skyport-baggage-routing/1-question.md) | Day 09 · Multi-level routing and branch-scoped checks |
+| [The Orion Relief Network's Emergency Dispatch](../../challenges/day-010/problem-01-orion-relief-dispatch/1-question.md) | Day 10 · Validation, priority routing, and Boolean `AND` |
+| [The Aurora City's Smart Transit Fare Calculator](../../challenges/day-010/problem-02-aurora-transit-fare/1-question.md) | Day 10 · Multi-input validation, piecewise fare, and sequential arithmetic |
 
 ## Concepts to explore
 

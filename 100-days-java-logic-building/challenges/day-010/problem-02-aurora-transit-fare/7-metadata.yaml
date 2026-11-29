@@ -1,0 +1,33 @@
+id: JAVA100-D010-P02
+day: 10
+day_topic: Combined Reasoning
+title: The Aurora City's Smart Transit Fare Calculator
+difficulty: Beginner to Intermediate
+language: Java
+input_type: Standard Input
+output_type: Standard Output
+concepts:
+  - input validation
+  - piecewise logic
+  - age classification
+  - sequential percentage calculations
+  - integer division
+  - truncation
+  - preserving original values
+  - combined conditional and arithmetic reasoning
+constraints:
+  age:
+    minimum: -5
+    maximum: 125
+  zones:
+    minimum: 0
+    maximum: 5
+  card:
+    valid_values: [0, 1]
+  peak:
+    valid_values: [0, 1]
+time_complexity: O(1)
+auxiliary_space_complexity: O(1)
+solution_file: 2-solution.md
+source_file: Main.java
+status: ready_for_review
