@@ -1,0 +1,18 @@
+problem_id: JAVA100-D008-P02
+day: 8
+title: "The Kingdom of Veloria's Citizen Records"
+slug: "kingdom-of-veloria-citizen-records"
+difficulty: beginner
+language: Java
+primary_topic: logical_classification
+concepts:
+  - domain_partitioning
+  - mutually_exclusive_categories
+  - exhaustive_categories
+  - ordered_conditional_branches
+  - inclusive_and_exclusive_boundaries
+  - classification_testing
+input_type: standard_input
+output_type: standard_output
+solution_file: Main.java
+status: prepared_review_pending

@@ -20,6 +20,8 @@ Decision-making, Boolean expressions, classification, and rule-based processing.
 | [The Midnight Museum's Entry Window](../../challenges/day-006/problem-02-midnight-museum-entry-window/1-question.md) | Day 06 · Half-open interval `[openingMinute, closingMinute)` |
 | [The Skyrail Courier Guild's Cargo Insurance](../../challenges/day-007/problem-01-skyrail-cargo-insurance/1-question.md) | Day 07 · Flat category pricing with ordered thresholds |
 | [The Undersea City's Water Conservation Bill](../../challenges/day-007/problem-02-undersea-city-water-bill/1-question.md) | Day 07 · Progressive band pricing and `long` arithmetic |
+| [The Asteria Observatory's Signal Classification](../../challenges/day-008/problem-01-asteria-observatory-signal-classifier/1-question.md) | Day 08 · Three-category ordered classification |
+| [The Kingdom of Veloria's Citizen Records](../../challenges/day-008/problem-02-kingdom-of-veloria-citizen-records/1-question.md) | Day 08 · Four-category ordered classification |
 
 ## Concepts to explore
 
