@@ -1,5 +1,11 @@
 # Changelog
 
+## Day 03 publication
+
+- Added the Day 03 landing page for divisibility and common multiples.
+- Published and reviewed The Signal Engineer's Compatibility Test and The Greenhouse's Harvest Selection.
+- Updated the repository overview, progress tracker, and relevant topic indexes for Day 03.
+
 ## Day 02 publication
 
 - Added the Day 02 landing page for multiple conditions and range counting.

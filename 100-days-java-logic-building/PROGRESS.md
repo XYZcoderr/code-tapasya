@@ -13,7 +13,7 @@ Legend:
 |---:|---|---|---|---|
 | 01 | Logic foundations | [x] The Kingdom's Number Oracle | [x] The Royal Eligibility Gate | Published |
 | 02 | Multiple conditions and range counting | [x] The Skywatcher's Missing Day | [x] The Calendar Cartographer's Ledger | Published |
-| 03 | Divisibility | [ ] | [ ] | Not started |
+| 03 | Divisibility and common multiples | [x] The Signal Engineer's Compatibility Test | [x] The Greenhouse's Harvest Selection | Published |
 | 04 | Comparison logic | [ ] | [ ] | Not started |
 | 05 | Boolean reasoning | [ ] | [ ] | Not started |
 | 06 | Boundary conditions | [ ] | [ ] | Not started |
@@ -35,9 +35,9 @@ Legend:
 
 Update these numbers when problems are actually published and reviewed.
 
-- Days published: 2 / 100
-- Problems published: 4 / 200
-- Problems reviewed: 4 / 200
-- Current active day: Day 02
+- Days published: 3 / 100
+- Problems published: 6 / 200
+- Problems reviewed: 6 / 200
+- Current active day: Day 03
 
-> Day 01 and Day 02 have been reviewed. Day 02's two Java programs compile successfully and pass all 25 documented test cases.
+> Day 01, Day 02, and Day 03 have been reviewed. Day 03's two Java programs compile successfully and pass all 24 documented test cases.

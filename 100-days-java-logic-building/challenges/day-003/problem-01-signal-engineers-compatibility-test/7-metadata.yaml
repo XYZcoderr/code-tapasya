@@ -1,0 +1,53 @@
+problem_id: JAVA100-D003-P01
+title: "The Signal Engineer's Compatibility Test"
+day: 3
+phase: 1
+phase_name: "Logic Foundations: Learn to Think Before You Code"
+topic: "Divisibility"
+role: "primary"
+difficulty: "beginner"
+status: "reviewed"
+language: "Java"
+input:
+  values: ["number", "K", "K positive divisors"]
+output:
+  type: "classification"
+  allowed_values: ["COMPATIBLE", "NOT_COMPATIBLE"]
+constraints:
+  number: {minimum: 1, maximum: 1000000000}
+  K: {minimum: 1, maximum: 100}
+  divisor: {minimum: 1, maximum: 1000000000}
+  repeated_divisors: "allowed"
+concepts:
+  - "modulo"
+  - "divisibility"
+  - "logical AND"
+  - "Boolean state"
+  - "loops"
+  - "universal validation"
+complexity:
+  time: "O(K)"
+  auxiliary_space: "O(1)"
+prerequisites:
+  - "Java program structure"
+  - "Scanner input"
+  - "Integer remainder"
+  - "if-else"
+  - "Boolean variables"
+  - "for loops"
+learning_outcomes:
+  - "Check divisibility using remainder"
+  - "Translate every into logical AND"
+  - "Process a variable number of requirements"
+  - "Maintain an all-checks Boolean state"
+  - "Avoid overwriting an earlier failure"
+  - "Design tests distinguishing AND from OR"
+files:
+  - "1-question.md"
+  - "2-solution.md"
+  - "3-explanation.md"
+  - "4-dry-run.md"
+  - "5-related-questions.md"
+  - "6-tests.md"
+  - "7-metadata.yaml"
+  - "Main.java"

@@ -1,0 +1,59 @@
+problem_id: JAVA100-D003-P02
+title: "The Greenhouse's Harvest Selection"
+day: 3
+phase: 1
+phase_name: "Logic Foundations: Learn to Think Before You Code"
+topic: "Divisibility"
+role: "challenge_extension"
+difficulty: "beginner"
+status: "reviewed"
+language: "Java"
+input:
+  values: ["L", "R", "A", "B"]
+output:
+  type: "space-separated qualifying integers or NONE"
+  ordering: "increasing"
+constraints:
+  L: {minimum: 1, maximum: 100000}
+  R: {minimum: 1, maximum: 100000}
+  range: "L <= R; both endpoints inclusive"
+  A: {minimum: 1, maximum: 100000}
+  B: {minimum: 1, maximum: 100000}
+concepts:
+  - "modulo"
+  - "divisibility"
+  - "logical AND"
+  - "for loops"
+  - "inclusive range traversal"
+  - "filtering"
+  - "Boolean state"
+  - "output formatting"
+  - "common multiples"
+  - "least common multiple"
+complexity:
+  time: "O(N), where N = R - L + 1"
+  auxiliary_space: "O(1)"
+prerequisites:
+  - "Java program structure"
+  - "Scanner input"
+  - "Modulo and divisibility"
+  - "Logical AND and OR"
+  - "Basic for loops"
+  - "Boolean variables"
+learning_outcomes:
+  - "Combine multiple divisibility conditions"
+  - "Use AND when every requirement must pass"
+  - "Traverse an inclusive integer range"
+  - "Print each qualifying value exactly once"
+  - "Detect an empty result"
+  - "Explain sorted output from traversal order"
+  - "Connect common multiples to least common multiple"
+files:
+  - "1-question.md"
+  - "2-solution.md"
+  - "3-explanation.md"
+  - "4-dry-run.md"
+  - "5-related-questions.md"
+  - "6-tests.md"
+  - "7-metadata.yaml"
+  - "Main.java"
