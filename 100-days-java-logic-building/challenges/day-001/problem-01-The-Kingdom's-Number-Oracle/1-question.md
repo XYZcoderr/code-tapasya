@@ -90,7 +90,8 @@ BALANCED
 
 **Explanation:** The net change is exactly zero, so the amount received and spent cancelled each other out.
 
-## Think Before You Code
+<details>
+<summary>Optional thinking prompts</summary>
 
 1. What does a positive net change mean in this story?
 2. What does a negative net change mean?
@@ -99,9 +100,14 @@ BALANCED
 5. Do the three categories cover every possible integer?
 6. Which condition should be checked first, and why?
 
-## Important Clarification
+</details>
+
+<details>
+<summary>Optional clarification</summary>
 
 The input is the **net change**, not the total money currently held by the kingdom. A wealthy kingdom can still report a shortfall for a particular day. Only the sign of the supplied value determines the output.
+
+</details>
 
 ## Starter Code
 

@@ -104,7 +104,8 @@ Both endpoints are included.
 ```
 **Explanation:** The range contains only 2024. Since it is a leap year and the endpoints are included, the count is 1.
 
-## Think Before You Code
+<details>
+<summary>Optional thinking prompts</summary>
 
 1. How can the leap-year rule from the primary problem be reused?
 2. Why must the loop include the ending year?
@@ -114,13 +115,18 @@ Both endpoints are included.
 6. What should the result be if no year qualifies?
 7. How many years can the loop inspect at most under these constraints?
 
-## Important Clarifications
+</details>
+
+<details>
+<summary>Optional clarifications</summary>
 
 - Both endpoints are included.
 - The input guarantees `startYear <= endYear`.
 - Apply the Gregorian leap-year rule to every year.
 - The output is a count, not a list.
 - Do not use a built-in calendar library.
+
+</details>
 
 ## Starter Code
 

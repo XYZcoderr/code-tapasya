@@ -1,0 +1,50 @@
+problem_id: JAVA100-D004-P02
+title: "The Championship Scoreboard"
+day: 4
+phase: 1
+phase_name: "Logic Foundations: Learn to Think Before You Code"
+topic: "Comparison Logic"
+role: "challenge_extension"
+difficulty: "beginner"
+status: "reviewed"
+language: "Java"
+input:
+  count: 3
+  order: ["scoreA", "scoreB", "scoreC"]
+  type: "signed integers"
+output:
+  type: "maximum score followed by number of tied finalists"
+  lines: 2
+constraints:
+  scoreA: {minimum: -1000000000, maximum: 1000000000}
+  scoreB: {minimum: -1000000000, maximum: 1000000000}
+  scoreC: {minimum: -1000000000, maximum: 1000000000}
+concepts:
+  - "relational operators"
+  - "maximum selection"
+  - "equality"
+  - "tie counting"
+  - "decision logic"
+  - "boundary testing"
+complexity:
+  time: "O(1)"
+  auxiliary_space: "O(1)"
+prerequisites:
+  - "Java program structure"
+  - "Scanner input"
+  - "Integer variables"
+  - "Basic if-else"
+learning_outcomes:
+  - "Find a maximum without sorting"
+  - "Count values tied at a maximum"
+  - "Separate maximum selection from tie counting"
+  - "Handle negative and boundary values"
+files:
+  - "1-question.md"
+  - "2-solution.md"
+  - "3-explanation.md"
+  - "4-dry-run.md"
+  - "5-related-questions.md"
+  - "6-tests.md"
+  - "7-metadata.yaml"
+  - "Main.java"

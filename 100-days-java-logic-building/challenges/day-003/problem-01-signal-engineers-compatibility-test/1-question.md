@@ -90,7 +90,8 @@ COMPATIBLE
 ```
 **Explanation:** Every positive integer is divisible by 1, and 37 is divisible by itself.
 
-## Think Before You Code
+<details>
+<summary>Optional thinking prompts</summary>
 
 1. Does one successful check make the number compatible, or must every check pass?
 2. What does a remainder of zero mean?
@@ -99,13 +100,18 @@ COMPATIBLE
 5. What test would expose a solution that accidentally uses OR instead of AND?
 6. Can a later successful check undo an earlier failure?
 
-## Important Clarifications
+</details>
+
+<details>
+<summary>Optional clarifications</summary>
 
 - The requirement is divisibility by **all** listed divisors, not at least one.
 - The divisor list may contain repeated values.
 - Divisor values are positive, so division by zero cannot occur.
 - The order of the divisors does not affect the answer.
 - Use integer remainder; do not use floating-point division.
+
+</details>
 
 ## Starter Code
 

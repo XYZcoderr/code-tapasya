@@ -21,6 +21,21 @@
 
 [Constraints.]
 
+<!-- Keep solution-revealing prompts, hints, and supplementary clarifications collapsed. -->
+<details>
+<summary>Optional thinking prompts</summary>
+
+[Prompts that help a learner reason about the problem without giving the solution away.]
+
+</details>
+
+<details>
+<summary>Optional clarifications</summary>
+
+[Supplementary rules, edge-case notes, or guidance that should not appear before the learner chooses to reveal it.]
+
+</details>
+
 ## Example 1
 
 ### Input

@@ -1,0 +1,48 @@
+problem_id: JAVA100-D004-P01
+title: "The Twin Engines' Performance Trial"
+day: 4
+phase: 1
+phase_name: "Logic Foundations: Learn to Think Before You Code"
+topic: "Comparison Logic"
+role: "primary"
+difficulty: "beginner"
+status: "reviewed"
+language: "Java"
+input:
+  count: 2
+  order: ["speedA", "speedB"]
+  type: "signed integers"
+output:
+  type: "single classification word"
+  allowed_values: ["ENGINE_A", "ENGINE_B", "TIE"]
+constraints:
+  speedA: {minimum: -1000000000, maximum: 1000000000}
+  speedB: {minimum: -1000000000, maximum: 1000000000}
+concepts:
+  - "relational operators"
+  - "conditional statements"
+  - "equality"
+  - "decision logic"
+  - "boundary testing"
+complexity:
+  time: "O(1)"
+  auxiliary_space: "O(1)"
+prerequisites:
+  - "Java program structure"
+  - "Scanner input"
+  - "Integer variables"
+  - "Basic if-else"
+learning_outcomes:
+  - "Compare two signed integers precisely"
+  - "Handle greater-than, less-than, and equality cases"
+  - "Build mutually exclusive conditional branches"
+  - "Test negative and boundary values"
+files:
+  - "1-question.md"
+  - "2-solution.md"
+  - "3-explanation.md"
+  - "4-dry-run.md"
+  - "5-related-questions.md"
+  - "6-tests.md"
+  - "7-metadata.yaml"
+  - "Main.java"

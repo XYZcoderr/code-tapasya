@@ -12,6 +12,8 @@ Core Java language knowledge required to express problem-solving ideas.
 | [The Calendar Cartographer's Ledger](../../challenges/day-002/problem-02-calendar-cartographers-ledger/1-question.md) | Day 02 · Methods, `for` loops, and counters |
 | [The Signal Engineer's Compatibility Test](../../challenges/day-003/problem-01-signal-engineers-compatibility-test/1-question.md) | Day 03 · Boolean state across input values |
 | [The Greenhouse's Harvest Selection](../../challenges/day-003/problem-02-greenhouses-harvest-selection/1-question.md) | Day 03 · Range filtering and output formatting |
+| [The Twin Engines' Performance Trial](../../challenges/day-004/problem-01-twin-engines-performance-trial/1-question.md) | Day 04 · Signed-integer comparisons and `if-else` |
+| [The Championship Scoreboard](../../challenges/day-004/problem-02-championship-scoreboard/1-question.md) | Day 04 · Maximum selection and equality counts |
 
 ## Concepts to explore
 
@@ -20,6 +22,7 @@ Core Java language knowledge required to express problem-solving ideas.
 - Remainder operator (`%`)
 - `for` loops, methods, and integer counters
 - Boolean flags and space-separated output
+- Relational operators and integer comparisons
 
 ## Prerequisites
 

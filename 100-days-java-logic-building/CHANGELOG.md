@@ -1,5 +1,11 @@
 # Changelog
 
+## Day 04 publication
+
+- Reworked the Day 04 landing page to match the established daily challenge format.
+- Replaced placeholder examples, completed metadata, and added correctness arguments for both comparison problems.
+- Added the comparison-logic topic index and updated the repository overview, progress tracker, and existing topic indexes.
+
 ## Day 03 publication
 
 - Added the Day 03 landing page for divisibility and common multiples.

@@ -12,6 +12,8 @@ Decision-making, Boolean expressions, classification, and rule-based processing.
 | [The Calendar Cartographer's Ledger](../../challenges/day-002/problem-02-calendar-cartographers-ledger/1-question.md) | Day 02 · Reusing a Boolean rule while counting |
 | [The Signal Engineer's Compatibility Test](../../challenges/day-003/problem-01-signal-engineers-compatibility-test/1-question.md) | Day 03 · AND across a list of requirements |
 | [The Greenhouse's Harvest Selection](../../challenges/day-003/problem-02-greenhouses-harvest-selection/1-question.md) | Day 03 · AND while filtering a range |
+| [The Twin Engines' Performance Trial](../../challenges/day-004/problem-01-twin-engines-performance-trial/1-question.md) | Day 04 · Greater-than, less-than, and equality branches |
+| [The Championship Scoreboard](../../challenges/day-004/problem-02-championship-scoreboard/1-question.md) | Day 04 · Maximum selection and tie handling |
 
 ## Concepts to explore
 

@@ -110,7 +110,8 @@ NONE
 ```
 **Explanation:** Every integer is divisible by 1, so the divisibility-by-3 condition determines the matches.
 
-## Think Before You Code
+<details>
+<summary>Optional thinking prompts</summary>
 
 1. What does it mean to satisfy both divisibility requirements?
 2. Why is OR incorrect?
@@ -120,7 +121,10 @@ NONE
 6. Why will a left-to-right loop naturally produce increasing output?
 7. How can the primary problem's divisibility check be reused here?
 
-## Important Clarifications
+</details>
+
+<details>
+<summary>Optional clarifications</summary>
 
 - Both `L` and `R` are included.
 - A number must be divisible by both `A` and `B`.
@@ -129,6 +133,8 @@ NONE
 - Print `NONE` only if no value qualifies.
 - The range contains at most 100,000 integers.
 - A direct loop is the intended approach; do not use a built-in number-theory library.
+
+</details>
 
 ## Starter Code
 

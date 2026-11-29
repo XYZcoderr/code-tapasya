@@ -18,7 +18,7 @@ This is **not a conventional Data Structures and Algorithms challenge**. The cur
 - **Secondary discovery:** Topic-wise indexes
 - **Solutions:** Standalone Java programs using `Main`
 - **Progress tracking:** GitHub Markdown checklists and progress files
-- **Current publication:** Day 03 — *The Signal Engineer's Compatibility Test* and *The Greenhouse's Harvest Selection*
+- **Current publication:** Day 04 — *The Twin Engines' Performance Trial* and *The Championship Scoreboard*
 
 ## The learning framework
 
@@ -49,7 +49,8 @@ Every problem should encourage learners to:
 | [Day 01](challenges/day-001/README.md) | Logic foundations | [The Kingdom's Number Oracle](challenges/day-001/problem-01-The-Kingdom's-Number-Oracle/1-question.md) | [The Royal Eligibility Gate](challenges/day-001/problem-02-royal-eligibility-gate/1-question.md) | Published |
 | [Day 02](challenges/day-002/README.md) | Multiple conditions and range counting | [The Skywatcher's Missing Day](challenges/day-002/problem-01-skywatchers-missing-day/1-question.md) | [The Calendar Cartographer's Ledger](challenges/day-002/problem-02-calendar-cartographers-ledger/1-question.md) | Published |
 | [Day 03](challenges/day-003/README.md) | Divisibility and common multiples | [The Signal Engineer's Compatibility Test](challenges/day-003/problem-01-signal-engineers-compatibility-test/1-question.md) | [The Greenhouse's Harvest Selection](challenges/day-003/problem-02-greenhouses-harvest-selection/1-question.md) | Published |
-| Day 04–100 | See [Roadmap](ROADMAP.md) | To be added | To be added | Not started |
+| [Day 04](challenges/day-004/README.md) | Comparison logic | [The Twin Engines' Performance Trial](challenges/day-004/problem-01-twin-engines-performance-trial/1-question.md) | [The Championship Scoreboard](challenges/day-004/problem-02-championship-scoreboard/1-question.md) | Published |
+| Day 05–100 | See [Roadmap](ROADMAP.md) | To be added | To be added | Not started |
 
 ## Topic index
 
@@ -57,6 +58,7 @@ Browse problems by the idea they teach. A problem may appear in multiple topic i
 
 - [Java fundamentals](topics/java-fundamentals/README.md)
 - [Conditional logic](topics/conditional-logic/README.md)
+- [Comparison logic](topics/comparison-logic/README.md)
 - [Loops and iteration](topics/loops-and-iteration/README.md)
 - [Pattern printing](topics/pattern-printing/README.md)
 - [Number theory](topics/number-theory/README.md)
@@ -84,7 +86,7 @@ PROGRESS.md          GitHub-based progress tracker
 - The repository is public. Questions and solutions are both included.
 - Solutions are standalone Java programs. Platform-specific adapters are outside the initial scope.
 - No LeetCode, Codeforces, or other platform mapping is implied unless an exact related problem is verified and documented.
-- Day 01, Day 02, and Day 03 have been reviewed and published.
+- Day 01 through Day 04 have been reviewed and published.
 
 ## Suggested Java version
 

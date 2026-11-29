@@ -140,7 +140,8 @@ ABOVE_RANGE
 
 **Explanation:** Registration number `75` is greater than the upper limit `60`.
 
-## Think Before You Code
+<details>
+<summary>Optional thinking prompts</summary>
 
 1. What does it mean for an interval to include both its limits?
 2. Should a registration number equal to the lower limit be accepted?
@@ -150,12 +151,17 @@ ABOVE_RANGE
 6. If a number is neither below nor above the interval, what can you conclude?
 7. Why does the constraint `lowerLimit <= upperLimit` matter?
 
-## Important Clarifications
+</details>
+
+<details>
+<summary>Optional clarifications</summary>
 
 - The interval is inclusive: both endpoints are permitted.
 - The input guarantees that `lowerLimit` is not greater than `upperLimit`.
 - The three input values may be negative, zero, or positive.
 - You must classify the registration number; you do not need to validate the tournament's interval configuration.
+
+</details>
 
 ## Starter Code
 

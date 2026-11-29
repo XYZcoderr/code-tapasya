@@ -82,7 +82,8 @@ COMMON_YEAR
 ```
 **Explanation:** 2023 is not divisible by 4.
 
-## Think Before You Code
+<details>
+<summary>Optional thinking prompts</summary>
 
 1. What is the ordinary divisibility rule?
 2. Why does divisibility by 100 create an exception?
@@ -91,12 +92,17 @@ COMMON_YEAR
 5. Which part requires OR?
 6. Which test years would expose a solution that checks only divisibility by 4?
 
-## Important Clarifications
+</details>
+
+<details>
+<summary>Optional clarifications</summary>
 
 - Apply the Gregorian leap-year rule exactly as stated.
 - Divisibility means that the remainder is zero.
 - Do not use a built-in calendar library. Implement the rule yourself.
 - Print no additional text.
+
+</details>
 
 ## Starter Code
 
