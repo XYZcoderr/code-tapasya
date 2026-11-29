@@ -1,0 +1,18 @@
+problem_id: JAVA100-D007-P01
+day: 7
+title: "The Skyrail Courier Guild's Cargo Insurance"
+slug: "skyrail-cargo-insurance"
+difficulty: beginner
+language: Java
+primary_topic: piecewise_logic
+concepts:
+  - ordered_conditional_branches
+  - threshold_classification
+  - interval_partitioning
+  - flat_tier_pricing
+  - progressive_pricing
+  - boundary_testing
+input_type: standard_input
+output_type: standard_output
+solution_file: Main.java
+status: prepared_review_pending

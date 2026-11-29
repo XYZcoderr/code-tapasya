@@ -18,6 +18,8 @@ Decision-making, Boolean expressions, classification, and rule-based processing.
 | [The Clockwork Citadel's Three-Gate Protocol](../../challenges/day-005/problem-02-clockwork-citadel-gate/1-question.md) | Day 05 · Multi-route authorization and global override |
 | [The Aurora Rescue Drone's Launch Check](../../challenges/day-006/problem-01-aurora-rescue-drone-launch-check/1-question.md) | Day 06 · Closed interval `[minimumSafe, maximumSafe]` |
 | [The Midnight Museum's Entry Window](../../challenges/day-006/problem-02-midnight-museum-entry-window/1-question.md) | Day 06 · Half-open interval `[openingMinute, closingMinute)` |
+| [The Skyrail Courier Guild's Cargo Insurance](../../challenges/day-007/problem-01-skyrail-cargo-insurance/1-question.md) | Day 07 · Flat category pricing with ordered thresholds |
+| [The Undersea City's Water Conservation Bill](../../challenges/day-007/problem-02-undersea-city-water-bill/1-question.md) | Day 07 · Progressive band pricing and `long` arithmetic |
 
 ## Concepts to explore
 
