@@ -127,6 +127,27 @@ powerAvailable AND (stormDetected OR distressSignal) AND NOT maintenanceMode
 
 This expression is provided as a precise statement of the policy. Your task is to implement it correctly in Java.
 
+## Starter Code
+
+```java
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        boolean powerAvailable = scanner.nextInt() == 1;
+        boolean stormDetected = scanner.nextInt() == 1;
+        boolean distressSignal = scanner.nextInt() == 1;
+        boolean maintenanceMode = scanner.nextInt() == 1;
+
+        // Write your decision logic here.
+
+        scanner.close();
+    }
+}
+```
+
 <details>
 <summary><strong>Important Notes</strong></summary>
 

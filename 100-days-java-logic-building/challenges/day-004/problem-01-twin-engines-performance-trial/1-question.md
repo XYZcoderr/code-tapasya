@@ -93,6 +93,25 @@ ENGINE_A
 
 **Explanation:** Zero is greater than negative one, so Engine A is faster.
 
+## Starter Code
+
+```java
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        int speedA = scanner.nextInt();
+        int speedB = scanner.nextInt();
+
+        // Write your decision logic here.
+
+        scanner.close();
+    }
+}
+```
+
 <details>
 <summary>Optional clarifications</summary>
 

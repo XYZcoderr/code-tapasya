@@ -97,6 +97,26 @@ The values are guaranteed to be valid integers.
 
 **Explanation:** Negative scores still use normal integer ordering, so -2 is the highest score.
 
+## Starter Code
+
+```java
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        int scoreA = scanner.nextInt();
+        int scoreB = scanner.nextInt();
+        int scoreC = scanner.nextInt();
+
+        // Write your decision logic here.
+
+        scanner.close();
+    }
+}
+```
+
 <details>
 <summary>Optional clarifications</summary>
 

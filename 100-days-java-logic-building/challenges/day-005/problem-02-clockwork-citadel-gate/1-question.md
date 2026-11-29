@@ -126,6 +126,28 @@ The intended Boolean expression is:
 
 This expression is provided as a precise statement of the policy. Your task is to implement it correctly in Java.
 
+## Starter Code
+
+```java
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        boolean keycardValid = scanner.nextInt() == 1;
+        boolean biometricPassed = scanner.nextInt() == 1;
+        boolean emergencyCodeValid = scanner.nextInt() == 1;
+        boolean supervisorOverride = scanner.nextInt() == 1;
+        boolean lockdownActive = scanner.nextInt() == 1;
+
+        // Write your decision logic here.
+
+        scanner.close();
+    }
+}
+```
+
 <details>
 <summary><strong>Important Notes</strong></summary>
 
