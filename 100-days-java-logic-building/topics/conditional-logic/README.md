@@ -16,6 +16,8 @@ Decision-making, Boolean expressions, classification, and rule-based processing.
 | [The Championship Scoreboard](../../challenges/day-004/problem-02-championship-scoreboard/1-question.md) | Day 04 · Maximum selection and tie handling |
 | [The Lighthouse's Storm-Signal Console](../../challenges/day-005/problem-01-lighthouse-storm-signal/1-question.md) | Day 05 · Compound Boolean expressions (`&&`, `\|\|`, `!`) |
 | [The Clockwork Citadel's Three-Gate Protocol](../../challenges/day-005/problem-02-clockwork-citadel-gate/1-question.md) | Day 05 · Multi-route authorization and global override |
+| [The Aurora Rescue Drone's Launch Check](../../challenges/day-006/problem-01-aurora-rescue-drone-launch-check/1-question.md) | Day 06 · Closed interval `[minimumSafe, maximumSafe]` |
+| [The Midnight Museum's Entry Window](../../challenges/day-006/problem-02-midnight-museum-entry-window/1-question.md) | Day 06 · Half-open interval `[openingMinute, closingMinute)` |
 
 ## Concepts to explore
 

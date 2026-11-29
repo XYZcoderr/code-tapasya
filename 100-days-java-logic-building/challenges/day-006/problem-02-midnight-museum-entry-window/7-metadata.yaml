@@ -1,0 +1,17 @@
+problem_id: JAVA100-D006-P02
+day: 6
+title: "The Midnight Museum's Entry Window"
+slug: "midnight-museum-entry-window"
+difficulty: beginner
+language: Java
+primary_topic: boundary_conditions
+concepts:
+  - inclusive_boundaries
+  - exclusive_boundaries
+  - interval_membership
+  - relational_operators
+  - boundary_value_testing
+input_type: standard_input
+output_type: standard_output
+solution_file: Main.java
+status: prepared_review_pending
