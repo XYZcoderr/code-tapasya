@@ -1,0 +1,18 @@
+problem_id: JAVA100-D005-P02
+day: 5
+title: "The Clockwork Citadel's Three-Gate Protocol"
+slug: "clockwork-citadel-three-gate-protocol"
+difficulty: beginner
+language: Java
+primary_topic: boolean_reasoning
+concepts:
+  - boolean_values
+  - logical_and
+  - logical_or
+  - logical_not
+  - parentheses_and_grouping
+  - compound_conditions
+input_type: standard_input
+output_type: standard_output
+solution_file: Main.java
+status: prepared_review_pending

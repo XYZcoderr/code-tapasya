@@ -14,6 +14,8 @@ Decision-making, Boolean expressions, classification, and rule-based processing.
 | [The Greenhouse's Harvest Selection](../../challenges/day-003/problem-02-greenhouses-harvest-selection/1-question.md) | Day 03 · AND while filtering a range |
 | [The Twin Engines' Performance Trial](../../challenges/day-004/problem-01-twin-engines-performance-trial/1-question.md) | Day 04 · Greater-than, less-than, and equality branches |
 | [The Championship Scoreboard](../../challenges/day-004/problem-02-championship-scoreboard/1-question.md) | Day 04 · Maximum selection and tie handling |
+| [The Lighthouse's Storm-Signal Console](../../challenges/day-005/problem-01-lighthouse-storm-signal/1-question.md) | Day 05 · Compound Boolean expressions (`&&`, `\|\|`, `!`) |
+| [The Clockwork Citadel's Three-Gate Protocol](../../challenges/day-005/problem-02-clockwork-citadel-gate/1-question.md) | Day 05 · Multi-route authorization and global override |
 
 ## Concepts to explore
 
