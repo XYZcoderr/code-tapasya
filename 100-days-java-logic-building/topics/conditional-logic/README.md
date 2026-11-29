@@ -22,6 +22,8 @@ Decision-making, Boolean expressions, classification, and rule-based processing.
 | [The Undersea City's Water Conservation Bill](../../challenges/day-007/problem-02-undersea-city-water-bill/1-question.md) | Day 07 · Progressive band pricing and `long` arithmetic |
 | [The Asteria Observatory's Signal Classification](../../challenges/day-008/problem-01-asteria-observatory-signal-classifier/1-question.md) | Day 08 · Three-category ordered classification |
 | [The Kingdom of Veloria's Citizen Records](../../challenges/day-008/problem-02-kingdom-of-veloria-citizen-records/1-question.md) | Day 08 · Four-category ordered classification |
+| [The Moonbase Rover's Mission Decision Tree](../../challenges/day-009/problem-01-moonbase-rover/1-question.md) | Day 09 · Priority-ordered nested decision tree |
+| [The Skyport's Autonomous Baggage Routing System](../../challenges/day-009/problem-02-skyport-baggage-routing/1-question.md) | Day 09 · Multi-level routing and branch-scoped checks |
 
 ## Concepts to explore
 

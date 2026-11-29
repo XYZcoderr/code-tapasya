@@ -1,0 +1,15 @@
+id: JAVA100-D009-P02
+day: 9
+day_topic: Decision Trees
+title: The Skyport's Autonomous Baggage Routing System
+difficulty: Beginner
+language: Java
+concepts:
+  - decision trees
+  - ordered routing
+  - nested if-else
+  - priority rules
+  - branch coverage
+time_complexity: O(1)
+auxiliary_space_complexity: O(1)
+status: ready_for_review

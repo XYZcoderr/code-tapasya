@@ -1,0 +1,15 @@
+id: JAVA100-D009-P01
+day: 9
+day_topic: Decision Trees
+title: The Moonbase Rover's Mission Decision Tree
+difficulty: Beginner
+language: Java
+concepts:
+  - decision trees
+  - ordered decisions
+  - nested if-else
+  - priority rules
+  - boundary-value analysis
+time_complexity: O(1)
+auxiliary_space_complexity: O(1)
+status: ready_for_review
