@@ -25,12 +25,13 @@ Phase 1 builds core conditional reasoning, boundary analysis, Boolean logic, and
 - [Project 1 — NovaCity Smart Operations Control Center](PROJECT_1_NOVACITY_SMART_OPERATIONS/README.md)
   - [Problem Statement & Docs](PROJECT_1_NOVACITY_SMART_OPERATIONS/docs/01-problem-statement.md)
   - [Java Source (`Main.java`)](PROJECT_1_NOVACITY_SMART_OPERATIONS/src/Main.java)
-  - [Test Cases](PROJECT_1_NOVACITY_SMART_OPERATIONS/docs/07-test-cases.md)
+  - [Test Cases](PROJECT_1_NOVACITY_SMART_OPERATIONS/tests/manual-test-cases.md)
 
 ## Phase 1 Documents
 
 - [Learning Path](LEARNING_PATH.md)
 - [Phase 1 Concept Map](PHASE_1_CONCEPT_MAP.md)
+- [Test Report](TEST_REPORT.md)
 
 ---
 
