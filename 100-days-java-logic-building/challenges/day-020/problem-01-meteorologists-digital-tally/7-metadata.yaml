@@ -1,0 +1,44 @@
+id: JAVA100-D020-P01
+day: 20
+phase: 2
+phase_name: Loops and Pattern Intelligence
+topic: Loop invariants
+subtopic: Digit accumulation
+title: "The Meteorologist's Digital Tally"
+difficulty: beginner
+language: Java
+input_type: single_non_negative_integer
+output_type: integer
+constraints:
+  minimum: 0
+  maximum: 2147483647
+required_concepts:
+  - while loop
+  - accumulator
+  - remainder operator
+  - integer division
+  - loop invariant
+  - loop termination
+restrictions:
+  - Do not convert the input into a string.
+  - Process digits using arithmetic operations.
+  - Use a loop.
+complexity:
+  time: O(d), where d is the number of decimal digits
+  auxiliary_space: O(1)
+learning_objectives:
+  - Extract the last decimal digit using remainder by 10.
+  - Remove the last decimal digit using integer division by 10.
+  - Accumulate a result across loop iterations.
+  - State and prove a loop invariant.
+  - Explain why the loop terminates.
+files:
+  - 1-question.md
+  - 2-solution.md
+  - 3-explanation.md
+  - 4-dry-run.md
+  - 5-related-questions.md
+  - 6-tests.md
+  - 7-metadata.yaml
+  - Main.java
+status: ready_for_review

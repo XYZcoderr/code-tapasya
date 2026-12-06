@@ -1,0 +1,48 @@
+id: JAVA100-D020-P02
+day: 20
+phase: 2
+phase_name: Loops and Pattern Intelligence
+topic: Loop invariants
+subtopic: Repeated digit-sum transformation
+title: "The Satellite's Signal Stabilizer"
+difficulty: beginner_to_intermediate
+language: Java
+input_type: single_non_negative_integer
+output_type: single_digit_integer
+constraints:
+  minimum: 0
+  maximum: 2147483647
+required_concepts:
+  - nested while loops
+  - repeated transformation
+  - accumulator reset
+  - remainder operator
+  - integer division
+  - inner loop invariant
+  - outer loop invariant
+  - loop termination
+restrictions:
+  - Do not convert the input into a string.
+  - Use an inner loop to calculate one digit sum.
+  - Use an outer loop to repeat the transformation.
+  - Do not replace the iterative process with the digital-root formula.
+complexity:
+  time: O(d), where d is the number of decimal digits in the original input
+  auxiliary_space: O(1)
+learning_objectives:
+  - Separate one transformation from repetition of that transformation.
+  - Design nested loops with clear responsibilities.
+  - Maintain a fresh accumulator for every transformation pass.
+  - State and prove inner and outer loop invariants.
+  - Prove that the repeated transformation terminates.
+  - Connect repeated digit sums to the digital root.
+files:
+  - 1-question.md
+  - 2-solution.md
+  - 3-explanation.md
+  - 4-dry-run.md
+  - 5-related-questions.md
+  - 6-tests.md
+  - 7-metadata.yaml
+  - Main.java
+status: ready_for_review
