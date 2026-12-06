@@ -1,0 +1,34 @@
+id: JAVA100-D015-P01
+day: 15
+phase: 2
+phase_title: "Loops and Pattern Intelligence"
+topic: "Numerical patterns"
+problem_number: 1
+problem_title: "The Observatory's Number Ladder"
+slug: "observatory-number-ladder"
+difficulty: "Beginner"
+language: "Java"
+concepts:
+  - nested loops
+  - row-dependent loop bounds
+  - row-based values
+  - separators in formatted output
+  - arithmetic series
+input:
+  - name: N
+    type: integer
+    constraints: "1 <= N <= 9"
+output:
+  description: "N rows; row r contains r copies of integer r separated by one space."
+time_complexity: "O(N^2)"
+auxiliary_space_complexity: "O(1)"
+files:
+  - 1-question.md
+  - 2-solution.md
+  - 3-explanation.md
+  - 4-dry-run.md
+  - 5-related-questions.md
+  - 6-tests.md
+  - 7-metadata.yaml
+  - Main.java
+status: ready_for_review

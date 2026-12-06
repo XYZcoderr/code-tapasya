@@ -1,0 +1,36 @@
+id: JAVA100-D015-P02
+day: 15
+phase: 2
+phase_title: "Loops and Pattern Intelligence"
+topic: "Numerical patterns"
+problem_number: 2
+problem_title: "The Signal Tower's Counting Cascade"
+slug: "signal-tower-counting-cascade"
+difficulty: "Beginner"
+language: "Java"
+concepts:
+  - nested loops
+  - row-dependent loop bounds
+  - running counter
+  - state preservation across iterations
+  - sequence generation
+  - separators in formatted output
+input:
+  - name: N
+    type: integer
+    constraints: "1 <= N <= 100"
+output:
+  description: "A triangle with N rows; row r contains r consecutive values, continuing globally from 1."
+time_complexity: "O(N^2)"
+auxiliary_space_complexity: "O(1)"
+total_positions_formula: "N * (N + 1) / 2"
+files:
+  - 1-question.md
+  - 2-solution.md
+  - 3-explanation.md
+  - 4-dry-run.md
+  - 5-related-questions.md
+  - 6-tests.md
+  - 7-metadata.yaml
+  - Main.java
+status: ready_for_review

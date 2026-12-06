@@ -10,6 +10,8 @@ Reasoning about rows, columns, positions, spaces, and repeated structures.
 | [The Metro Station Staircase Display](../../challenges/day-013/problem-02-metro-station-staircase-display/1-question.md) | Day 13 · Row-dependent nested loops (right-angled triangle) |
 | [The Museum's Pixel Display](../../challenges/day-014/problem-01-museum-pixel-display/1-question.md) | Day 14 · Solid `N x N` grid traversal |
 | [The Greenhouse Window Frame](../../challenges/day-014/problem-02-greenhouse-window-frame/1-question.md) | Day 14 · Hollow `N x N` boundary conditions |
+| [The Observatory's Number Ladder](../../challenges/day-015/problem-01-observatory-number-ladder/1-question.md) | Day 15 · Row-derived numerical triangle |
+| [The Signal Tower's Counting Cascade](../../challenges/day-015/problem-02-signal-tower-counting-cascade/1-question.md) | Day 15 · Running counter across rows |
 
 ## Concepts to explore
 
