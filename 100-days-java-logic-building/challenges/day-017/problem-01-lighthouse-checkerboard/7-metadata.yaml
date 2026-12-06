@@ -1,0 +1,36 @@
+id: JAVA100-D017-P01
+day: 17
+phase: 2
+phase_title: "Loops and Pattern Intelligence"
+topic: "Alternating patterns"
+problem_number: 1
+problem_title: "The Lighthouse Checkerboard"
+slug: "lighthouse-checkerboard"
+difficulty: "Beginner"
+language: "Java"
+concepts:
+  - nested loops
+  - row and column coordinates
+  - even and odd numbers
+  - remainder operator
+  - coordinate parity
+  - conditional printing
+input:
+  - name: N
+    type: integer
+    constraints: "1 <= N <= 100"
+output:
+  description: "An N by N checkerboard using X and O, starting with X at the top-left."
+time_complexity: "O(N^2)"
+auxiliary_space_complexity: "O(1)"
+selection_rule: "(row + column) % 2 == 0 prints X; otherwise prints O."
+files:
+  - 1-question.md
+  - 2-solution.md
+  - 3-explanation.md
+  - 4-dry-run.md
+  - 5-related-questions.md
+  - 6-tests.md
+  - 7-metadata.yaml
+  - Main.java
+status: ready_for_review

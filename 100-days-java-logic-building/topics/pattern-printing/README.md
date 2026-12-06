@@ -14,6 +14,8 @@ Reasoning about rows, columns, positions, spaces, and repeated structures.
 | [The Signal Tower's Counting Cascade](../../challenges/day-015/problem-02-signal-tower-counting-cascade/1-question.md) | Day 15 · Running counter across rows |
 | [The Aurora Light Pyramid](../../challenges/day-016/problem-01-aurora-light-pyramid/1-question.md) | Day 16 · Centered pyramid with leading spaces |
 | [The Snowflake's Diamond Trail](../../challenges/day-016/problem-02-snowflakes-diamond-trail/1-question.md) | Day 16 · Symmetric diamond (expanding + contracting phases) |
+| [The Lighthouse Checkerboard](../../challenges/day-017/problem-01-lighthouse-checkerboard/1-question.md) | Day 17 · Square checkerboard via coordinate parity |
+| [The Orbit Grid Switchboard](../../challenges/day-017/problem-02-orbit-grid-switchboard/1-question.md) | Day 17 · Rectangular alternating grid (`R x C`) |
 
 ## Concepts to explore
 

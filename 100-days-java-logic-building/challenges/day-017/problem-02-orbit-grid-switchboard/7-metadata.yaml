@@ -1,0 +1,39 @@
+id: JAVA100-D017-P02
+day: 17
+phase: 2
+phase_title: "Loops and Pattern Intelligence"
+topic: "Alternating patterns"
+problem_number: 2
+problem_title: "The Orbit Grid Switchboard"
+slug: "orbit-grid-switchboard"
+difficulty: "Beginner"
+language: "Java"
+concepts:
+  - nested loops
+  - rectangular grids
+  - independent row and column bounds
+  - coordinate parity
+  - remainder operator
+  - conditional printing
+input:
+  - name: R
+    type: integer
+    constraints: "1 <= R <= 100"
+  - name: C
+    type: integer
+    constraints: "1 <= C <= 100"
+output:
+  description: "An R by C alternating grid using A and S, starting with A at the top-left."
+time_complexity: "O(R * C)"
+auxiliary_space_complexity: "O(1)"
+selection_rule: "(row + column) % 2 == 0 prints A; otherwise prints S."
+files:
+  - 1-question.md
+  - 2-solution.md
+  - 3-explanation.md
+  - 4-dry-run.md
+  - 5-related-questions.md
+  - 6-tests.md
+  - 7-metadata.yaml
+  - Main.java
+status: ready_for_review
