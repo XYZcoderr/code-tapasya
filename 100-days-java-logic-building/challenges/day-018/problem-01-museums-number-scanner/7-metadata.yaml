@@ -1,0 +1,22 @@
+id: JAVA100-D018-P01
+day: 18
+phase: 2
+phase_name: "Loops and Pattern Intelligence"
+topic: "Digit processing"
+problem_number: 1
+title: "The Museum's Number Scanner"
+difficulty: "Beginner"
+language: "Java"
+concepts:
+  - integer division
+  - while loop
+  - digit counting
+  - zero edge case
+  - signed integer handling
+input_type: "single integer"
+output_type: "single integer"
+constraints:
+  minimum: -2147483648
+  maximum: 2147483647
+solution_file: "Main.java"
+status: ready_for_review
