@@ -1,0 +1,41 @@
+id: JAVA100-D016-P02
+day: 16
+phase: 2
+phase_title: "Loops and Pattern Intelligence"
+topic: "Symmetry"
+problem_number: 2
+problem_title: "The Snowflake's Diamond Trail"
+slug: "snowflakes-diamond-trail"
+difficulty: "Beginner"
+language: "Java"
+concepts:
+  - nested loops
+  - centered patterns
+  - symmetry
+  - increasing and decreasing loop counters
+  - mirrored phases
+  - leading spaces
+input:
+  - name: N
+    type: integer
+    constraints: "1 <= N <= 100"
+output:
+  description: "A centered diamond with 2*N-1 rows; the middle row appears exactly once."
+time_complexity: "O(N^2)"
+auxiliary_space_complexity: "O(1)"
+formulas:
+  total_rows: "2 * N - 1"
+  leading_spaces: "N - row"
+  asterisks: "2 * row - 1"
+  upper_row_values: "1 through N"
+  lower_row_values: "N - 1 down through 1"
+files:
+  - 1-question.md
+  - 2-solution.md
+  - 3-explanation.md
+  - 4-dry-run.md
+  - 5-related-questions.md
+  - 6-tests.md
+  - 7-metadata.yaml
+  - Main.java
+status: ready_for_review

@@ -12,6 +12,8 @@ Reasoning about rows, columns, positions, spaces, and repeated structures.
 | [The Greenhouse Window Frame](../../challenges/day-014/problem-02-greenhouse-window-frame/1-question.md) | Day 14 · Hollow `N x N` boundary conditions |
 | [The Observatory's Number Ladder](../../challenges/day-015/problem-01-observatory-number-ladder/1-question.md) | Day 15 · Row-derived numerical triangle |
 | [The Signal Tower's Counting Cascade](../../challenges/day-015/problem-02-signal-tower-counting-cascade/1-question.md) | Day 15 · Running counter across rows |
+| [The Aurora Light Pyramid](../../challenges/day-016/problem-01-aurora-light-pyramid/1-question.md) | Day 16 · Centered pyramid with leading spaces |
+| [The Snowflake's Diamond Trail](../../challenges/day-016/problem-02-snowflakes-diamond-trail/1-question.md) | Day 16 · Symmetric diamond (expanding + contracting phases) |
 
 ## Concepts to explore
 

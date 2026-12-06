@@ -1,0 +1,37 @@
+id: JAVA100-D016-P01
+day: 16
+phase: 2
+phase_title: "Loops and Pattern Intelligence"
+topic: "Symmetry"
+problem_number: 1
+problem_title: "The Aurora Light Pyramid"
+slug: "aurora-light-pyramid"
+difficulty: "Beginner"
+language: "Java"
+concepts:
+  - nested loops
+  - centered patterns
+  - leading spaces
+  - odd-number sequence
+  - row-dependent loop bounds
+input:
+  - name: N
+    type: integer
+    constraints: "1 <= N <= 100"
+output:
+  description: "A centered pyramid with N rows; row r has N-r leading spaces and 2*r-1 asterisks."
+time_complexity: "O(N^2)"
+auxiliary_space_complexity: "O(1)"
+formulas:
+  leading_spaces: "N - row"
+  asterisks: "2 * row - 1"
+files:
+  - 1-question.md
+  - 2-solution.md
+  - 3-explanation.md
+  - 4-dry-run.md
+  - 5-related-questions.md
+  - 6-tests.md
+  - 7-metadata.yaml
+  - Main.java
+status: ready_for_review
