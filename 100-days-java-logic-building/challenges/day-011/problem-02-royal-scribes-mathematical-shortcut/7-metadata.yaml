@@ -1,0 +1,50 @@
+id: JAVA100-D011-P02
+title: The Royal Scribe's Mathematical Shortcut
+day: 11
+phase: 2
+phase_title: Loops and Pattern Intelligence
+topic: Basic iteration
+difficulty: beginner
+language: Java
+problem_type: implementation-and-analysis
+primary_concepts:
+  - counting loop
+  - accumulator
+  - arithmetic series
+  - formula derivation
+  - independent verification
+  - time complexity
+  - integer overflow
+input:
+  - one positive integer N
+output:
+  - iterative sum
+  - formula sum
+  - MATCH or MISMATCH
+constraints:
+  N: 1 <= N <= 1000000000
+numeric_type: long
+time_complexity:
+  iterative_method: O(N)
+  formula_method: O(1)
+  complete_required_program: O(N)
+auxiliary_space_complexity: O(1)
+solution_file: Main.java
+files:
+  - 1-question.md
+  - 2-solution.md
+  - 3-explanation.md
+  - 4-dry-run.md
+  - 5-related-questions.md
+  - 6-tests.md
+  - 7-metadata.yaml
+  - Main.java
+tags:
+  - java
+  - iteration
+  - arithmetic-series
+  - formula
+  - complexity-analysis
+  - integer-overflow
+  - logic-building
+status: ready_for_review

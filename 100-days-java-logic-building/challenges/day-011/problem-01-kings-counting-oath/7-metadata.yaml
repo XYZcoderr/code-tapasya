@@ -1,0 +1,41 @@
+id: JAVA100-D011-P01
+title: The King's Counting Oath
+day: 11
+phase: 2
+phase_title: Loops and Pattern Intelligence
+topic: Basic iteration
+difficulty: beginner
+language: Java
+problem_type: implementation
+primary_concepts:
+  - for loop
+  - inclusive range
+  - accumulator
+  - sequential output
+  - loop invariant
+input:
+  - one positive integer N
+output:
+  - integers from 1 through N separated by one space
+  - sum of integers from 1 through N
+constraints:
+  N: 1 <= N <= 10000
+time_complexity: O(N)
+auxiliary_space_complexity: O(1)
+solution_file: Main.java
+files:
+  - 1-question.md
+  - 2-solution.md
+  - 3-explanation.md
+  - 4-dry-run.md
+  - 5-related-questions.md
+  - 6-tests.md
+  - 7-metadata.yaml
+  - Main.java
+tags:
+  - java
+  - iteration
+  - loops
+  - accumulator
+  - logic-building
+status: ready_for_review

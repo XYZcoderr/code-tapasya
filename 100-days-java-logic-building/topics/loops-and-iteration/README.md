@@ -9,6 +9,8 @@ Repeated execution, counters, traversal, and loop-based processing.
 | [The Calendar Cartographer's Ledger](../../challenges/day-002/problem-02-calendar-cartographers-ledger/1-question.md) | Day 02 · Inclusive range traversal and conditional counting |
 | [The Signal Engineer's Compatibility Test](../../challenges/day-003/problem-01-signal-engineers-compatibility-test/1-question.md) | Day 03 · Iterating through a variable number of requirements |
 | [The Greenhouse's Harvest Selection](../../challenges/day-003/problem-02-greenhouses-harvest-selection/1-question.md) | Day 03 · Inclusive traversal and filtering |
+| [The King's Counting Oath](../../challenges/day-011/problem-01-kings-counting-oath/1-question.md) | Day 11 · Counting loops, inclusive ranges, and accumulators |
+| [The Royal Scribe's Mathematical Shortcut](../../challenges/day-011/problem-02-royal-scribes-mathematical-shortcut/1-question.md) | Day 11 · Iterative vs. formula sum and independent verification |
 
 ## Concepts to explore
 
