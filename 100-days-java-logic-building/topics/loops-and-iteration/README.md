@@ -15,6 +15,8 @@ Repeated execution, counters, traversal, and loop-based processing.
 | [The Royal Festival's Double-Qualified Days](../../challenges/day-012/problem-02-royal-festivals-double-qualified-days/1-question.md) | Day 12 · Compound Boolean `AND` counting |
 | [The Greenhouse Light Grid](../../challenges/day-013/problem-01-greenhouse-light-grid/1-question.md) | Day 13 · Nested loops for rectangular grids |
 | [The Metro Station Staircase Display](../../challenges/day-013/problem-02-metro-station-staircase-display/1-question.md) | Day 13 · Row-dependent nested loops |
+| [The Museum's Pixel Display](../../challenges/day-014/problem-01-museum-pixel-display/1-question.md) | Day 14 · Solid `N x N` grid traversal |
+| [The Greenhouse Window Frame](../../challenges/day-014/problem-02-greenhouse-window-frame/1-question.md) | Day 14 · Hollow `N x N` boundary conditions |
 
 ## Concepts to explore
 

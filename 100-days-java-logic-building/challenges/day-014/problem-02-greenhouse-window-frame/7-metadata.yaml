@@ -1,0 +1,38 @@
+id: JAVA100-D014-P02
+day: 14
+phase: 2
+phase_title: "Loops and Pattern Intelligence"
+topic: "Row-column relationships"
+problem_number: 2
+problem_title: "The Greenhouse Window Frame"
+slug: "greenhouse-window-frame"
+difficulty: "Beginner"
+language: "Java"
+concepts:
+  - nested loops
+  - row and column coordinates
+  - boundary conditions
+  - Boolean expressions
+  - logical OR
+  - logical AND
+  - conditional printing
+input:
+  - name: N
+    type: integer
+    constraints: "1 <= N <= 100"
+output:
+  description: "N lines of N characters; asterisks on the boundary and spaces in the interior."
+time_complexity: "O(N^2)"
+auxiliary_space_complexity: "O(1)"
+boundary_condition: "row == 1 || row == N || column == 1 || column == N"
+interior_condition: "row > 1 && row < N && column > 1 && column < N"
+files:
+  - 1-question.md
+  - 2-solution.md
+  - 3-explanation.md
+  - 4-dry-run.md
+  - 5-related-questions.md
+  - 6-tests.md
+  - 7-metadata.yaml
+  - Main.java
+status: ready_for_review

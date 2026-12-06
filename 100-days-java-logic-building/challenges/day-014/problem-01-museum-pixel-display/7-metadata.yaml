@@ -1,0 +1,33 @@
+id: JAVA100-D014-P01
+day: 14
+phase: 2
+phase_title: "Loops and Pattern Intelligence"
+topic: "Row-column relationships"
+problem_number: 1
+problem_title: "The Museum's Pixel Display"
+slug: "museum-pixel-display"
+difficulty: "Beginner"
+language: "Java"
+concepts:
+  - nested loops
+  - row and column coordinates
+  - fixed inner-loop bounds
+  - print versus println
+input:
+  - name: N
+    type: integer
+    constraints: "1 <= N <= 100"
+output:
+  description: "N lines, each containing exactly N asterisks and no spaces."
+time_complexity: "O(N^2)"
+auxiliary_space_complexity: "O(1)"
+files:
+  - 1-question.md
+  - 2-solution.md
+  - 3-explanation.md
+  - 4-dry-run.md
+  - 5-related-questions.md
+  - 6-tests.md
+  - 7-metadata.yaml
+  - Main.java
+status: ready_for_review
