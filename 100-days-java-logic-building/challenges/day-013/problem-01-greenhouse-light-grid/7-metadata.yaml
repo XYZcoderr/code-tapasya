@@ -1,0 +1,42 @@
+id: JAVA100-D013-P01
+title: The Greenhouse Light Grid
+day: 13
+phase: 2
+phase_title: Loops and Pattern Intelligence
+topic: Nested loops
+difficulty: beginner
+language: Java
+problem_type: pattern-generation
+primary_concepts:
+  - nested for loops
+  - row and column traversal
+  - inner-loop reinitialization
+  - output formatting
+input:
+  - R: number of rows
+  - C: number of columns
+output:
+  - rectangular grid of R rows and C stars per row
+constraints:
+  R: 1 <= R <= 100
+  C: 1 <= C <= 100
+time_complexity: O(R * C)
+auxiliary_space_complexity: O(1)
+solution_file: Main.java
+files:
+  - 1-question.md
+  - 2-solution.md
+  - 3-explanation.md
+  - 4-dry-run.md
+  - 5-related-questions.md
+  - 6-tests.md
+  - 7-metadata.yaml
+  - Main.java
+tags:
+  - java
+  - nested-loops
+  - patterns
+  - rows
+  - columns
+  - logic-building
+status: ready_for_review

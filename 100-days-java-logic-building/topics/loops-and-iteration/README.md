@@ -13,6 +13,8 @@ Repeated execution, counters, traversal, and loop-based processing.
 | [The Royal Scribe's Mathematical Shortcut](../../challenges/day-011/problem-02-royal-scribes-mathematical-shortcut/1-question.md) | Day 11 · Iterative vs. formula sum and independent verification |
 | [The Kingdom's Eligible Harvest](../../challenges/day-012/problem-01-kingdoms-eligible-harvest/1-question.md) | Day 12 · Conditional counting and divisibility |
 | [The Royal Festival's Double-Qualified Days](../../challenges/day-012/problem-02-royal-festivals-double-qualified-days/1-question.md) | Day 12 · Compound Boolean `AND` counting |
+| [The Greenhouse Light Grid](../../challenges/day-013/problem-01-greenhouse-light-grid/1-question.md) | Day 13 · Nested loops for rectangular grids |
+| [The Metro Station Staircase Display](../../challenges/day-013/problem-02-metro-station-staircase-display/1-question.md) | Day 13 · Row-dependent nested loops |
 
 ## Concepts to explore
 

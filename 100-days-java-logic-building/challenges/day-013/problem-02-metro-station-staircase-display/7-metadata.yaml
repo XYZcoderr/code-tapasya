@@ -1,0 +1,42 @@
+id: JAVA100-D013-P02
+title: The Metro Station Staircase Display
+day: 13
+phase: 2
+phase_title: Loops and Pattern Intelligence
+topic: Nested loops
+difficulty: beginner
+language: Java
+problem_type: pattern-generation
+primary_concepts:
+  - nested for loops
+  - variable inner-loop bound
+  - row-dependent repetition
+  - triangular numbers
+  - time complexity
+input:
+  - N: number of rows
+output:
+  - left-aligned increasing right-angled triangle of stars
+constraints:
+  N: 1 <= N <= 100
+time_complexity: O(N^2)
+auxiliary_space_complexity: O(1)
+total_symbols: N * (N + 1) / 2
+solution_file: Main.java
+files:
+  - 1-question.md
+  - 2-solution.md
+  - 3-explanation.md
+  - 4-dry-run.md
+  - 5-related-questions.md
+  - 6-tests.md
+  - 7-metadata.yaml
+  - Main.java
+tags:
+  - java
+  - nested-loops
+  - patterns
+  - triangular-numbers
+  - variable-loop-bound
+  - logic-building
+status: ready_for_review
