@@ -1,0 +1,50 @@
+id: JAVA100-D012-P02
+title: The Royal Festival's Double-Qualified Days
+day: 12
+phase: 2
+phase_title: Loops and Pattern Intelligence
+topic: Counting loops
+difficulty: beginner
+language: Java
+problem_type: compound-conditional-counting
+primary_concepts:
+  - inclusive range traversal
+  - modulo operator
+  - divisibility
+  - logical AND
+  - compound boolean condition
+  - conditional counting
+input:
+  - L: inclusive lower bound
+  - R: inclusive upper bound
+  - A: first positive divisor
+  - B: second positive divisor
+output:
+  - count of values in [L, R] divisible by both A and B
+constraints:
+  L: 1 <= L <= 1000000000
+  R: L <= R <= 1000000000
+  A: 1 <= A <= 1000000000
+  B: 1 <= B <= 1000000000
+time_complexity: O(R - L + 1)
+auxiliary_space_complexity: O(1)
+numeric_type: long
+solution_file: Main.java
+files:
+  - 1-question.md
+  - 2-solution.md
+  - 3-explanation.md
+  - 4-dry-run.md
+  - 5-related-questions.md
+  - 6-tests.md
+  - 7-metadata.yaml
+  - Main.java
+tags:
+  - java
+  - loops
+  - counting
+  - modulo
+  - boolean-logic
+  - logical-and
+  - logic-building
+status: ready_for_review

@@ -11,6 +11,8 @@ Repeated execution, counters, traversal, and loop-based processing.
 | [The Greenhouse's Harvest Selection](../../challenges/day-003/problem-02-greenhouses-harvest-selection/1-question.md) | Day 03 · Inclusive traversal and filtering |
 | [The King's Counting Oath](../../challenges/day-011/problem-01-kings-counting-oath/1-question.md) | Day 11 · Counting loops, inclusive ranges, and accumulators |
 | [The Royal Scribe's Mathematical Shortcut](../../challenges/day-011/problem-02-royal-scribes-mathematical-shortcut/1-question.md) | Day 11 · Iterative vs. formula sum and independent verification |
+| [The Kingdom's Eligible Harvest](../../challenges/day-012/problem-01-kingdoms-eligible-harvest/1-question.md) | Day 12 · Conditional counting and divisibility |
+| [The Royal Festival's Double-Qualified Days](../../challenges/day-012/problem-02-royal-festivals-double-qualified-days/1-question.md) | Day 12 · Compound Boolean `AND` counting |
 
 ## Concepts to explore
 

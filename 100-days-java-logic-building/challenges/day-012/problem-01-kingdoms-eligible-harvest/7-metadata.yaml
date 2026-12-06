@@ -1,0 +1,46 @@
+id: JAVA100-D012-P01
+title: The Kingdom's Eligible Harvest
+day: 12
+phase: 2
+phase_title: Loops and Pattern Intelligence
+topic: Counting loops
+difficulty: beginner
+language: Java
+problem_type: conditional-counting
+primary_concepts:
+  - inclusive range traversal
+  - modulo operator
+  - divisibility
+  - conditional counting
+  - counter initialization
+input:
+  - L: inclusive lower bound
+  - R: inclusive upper bound
+  - K: positive divisor
+output:
+  - count of values in [L, R] divisible by K
+constraints:
+  L: 1 <= L <= 1000000000
+  R: L <= R <= 1000000000
+  K: 1 <= K <= 1000000000
+time_complexity: O(R - L + 1)
+auxiliary_space_complexity: O(1)
+numeric_type: long
+solution_file: Main.java
+files:
+  - 1-question.md
+  - 2-solution.md
+  - 3-explanation.md
+  - 4-dry-run.md
+  - 5-related-questions.md
+  - 6-tests.md
+  - 7-metadata.yaml
+  - Main.java
+tags:
+  - java
+  - loops
+  - counting
+  - modulo
+  - divisibility
+  - logic-building
+status: ready_for_review
