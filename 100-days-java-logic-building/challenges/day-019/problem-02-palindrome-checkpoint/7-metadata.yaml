@@ -1,0 +1,29 @@
+id: JAVA100-D019-P02
+day: 19
+phase: 2
+phase_name: "Loops and Pattern Intelligence"
+topic: "Repeated transformations"
+problem_number: 2
+title: "The Palindrome Checkpoint"
+difficulty: "Beginner"
+language: "Java"
+concepts:
+  - remainder
+  - integer division
+  - while loop
+  - digit extraction
+  - number reversal
+  - palindrome
+  - preserving original input
+input_type: "single signed integer"
+output_type: "YES or NO"
+constraints:
+  minimum: -2147483648
+  maximum: 2147483647
+implementation_restrictions:
+  - "No string conversion"
+  - "No character arrays"
+negative_input_behavior: "Print NO"
+reversed_value_type: "long"
+solution_file: "Main.java"
+status: ready_for_review

@@ -1,0 +1,24 @@
+id: JAVA100-D019-P01
+day: 19
+phase: 2
+phase_name: "Loops and Pattern Intelligence"
+topic: "Repeated transformations"
+problem_number: 1
+title: "The Odometer Rewind"
+difficulty: "Beginner"
+language: "Java"
+concepts:
+  - remainder
+  - integer division
+  - while loop
+  - digit extraction
+  - number reversal
+  - overflow detection
+input_type: "single signed integer"
+output_type: "reversed integer or OVERFLOW"
+constraints:
+  minimum: -2147483648
+  maximum: 2147483647
+overflow_behavior: "Print OVERFLOW when the reversed mathematical value is outside the Java int range"
+solution_file: "Main.java"
+status: ready_for_review
