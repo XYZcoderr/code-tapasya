@@ -1,8 +1,8 @@
-# Phase 2 Capstone — Loops and Pattern Intelligence
+# Phase 3 Capstone — Loops and Pattern Intelligence (Days 21–30)
 
 **Three implemented Java projects | GitHub-ready learning repository**
 
-Phase 2 teaches learners to understand repetition rather than memorize loop syntax. These projects connect iteration, nested loops, row-column relationships, pattern construction, digit processing, repeated transformations, counting, aggregation, and loop invariants to small but coherent systems.
+Phase 3 teaches learners to understand repetition rather than memorize loop syntax. These projects connect iteration, nested loops, row-column relationships, pattern construction, digit processing, repeated transformations, counting, aggregation, and loop invariants to small but coherent systems.
 
 ## Projects
 
@@ -15,7 +15,7 @@ Phase 2 teaches learners to understand repetition rather than memorize loop synt
 ## Repository map
 
 ```text
-phase-2-three-projects/
+phase-03-number-theory-days-21-to-30/
 ├── README.md
 ├── LEARNING_PATH.md
 ├── PHASE_2_CONCEPT_MAP.md
@@ -52,7 +52,7 @@ Each project is standalone. No external libraries are required.
 2. **DeepSpace Numeric Forensics** — learn how repeated remainder and division extract digits, and how nested repetition reduces a value.
 3. **NovaCity GridCraft** — move to nested loops, row-column relationships, boundaries, alternating cells, and symmetry.
 
-## Phase 2 learning contract
+## Phase 3 learning contract
 
 The projects intentionally avoid arrays, collections, recursion, object-oriented design patterns, and advanced data structures. Those topics belong to later learning phases. The focus is to make loop state, repetition, and the relationship between iteration variables explicit.
 
