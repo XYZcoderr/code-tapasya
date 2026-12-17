@@ -28,6 +28,8 @@ Divisibility, parity, primes, factors, greatest common divisor, least common mul
 | [The Deep Space Relay Binary Power Engine](../../challenges/day-028/02-the-deep-space-relay-binary-power-engine/1-question.md) | Day 28 · Binary exponentiation (`O(log B)`) |
 | [The Navigation Beacon Coprimality Check](../../challenges/day-29/01-the-navigation-beacon-coprimality-check/1-question.md) | Day 29 · Coprimality check via `gcd(a, b) == 1` |
 | [The Forest Canopy Coprime Population](../../challenges/day-29/02-the-forest-canopy-coprime-population/1-question.md) | Day 29 · Counting coprime integers in `[left, right]` |
+| [The Volcanic Observatory Number Fingerprint](../../challenges/day-030/01-the-volcanic-observatory-number-fingerprint/1-question.md) | Day 30 · Combined prime, non-perfect, and coprime filter |
+| [The Asteroid Belt Early Elimination Radar](../../challenges/day-030/02-the-asteroid-belt-early-elimination-radar/1-question.md) | Day 30 · Early-elimination pre-filtering on combined checks |
 
 ## Concepts to explore
 

@@ -1,0 +1,17 @@
+day: 30
+topic: Mathematical synthesis
+problem_number: 2
+title: "The Asteroid Belt: Early-Elimination Radar"
+difficulty: Advanced
+concepts:
+  - prime numbers
+  - perfect numbers
+  - proper divisors
+  - divisor-pair enumeration
+  - greatest common divisor
+  - coprimality
+  - Boolean predicates
+  - early elimination
+input_type: inclusive range L R and reference K
+output_type: count of qualifying integers
+java_version: 8+
