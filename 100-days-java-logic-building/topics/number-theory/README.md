@@ -24,6 +24,8 @@ Divisibility, parity, primes, factors, greatest common divisor, least common mul
 | [The Archive of Balanced Numbers Range Sieve](../../challenges/day-026/02-archive-of-balanced-numbers-range-sieve/1-question.md) | Day 26 · Range divisor-sum sieve (`O(R log R)`) |
 | [The Museum of Self-Describing Numbers](../../challenges/day-027/01-the-museum-of-self-describing-numbers/1-question.md) | Day 27 · Armstrong number check with integer powers |
 | [The Planetarium Armstrong Discovery Range](../../challenges/day-027/02-the-planetarium-armstrong-discovery-range/1-question.md) | Day 27 · Range scan for Armstrong numbers |
+| [The Quantum Vault Power Signature Decoder](../../challenges/day-028/01-the-quantum-vault-power-signature-decoder/1-question.md) | Day 28 · Iterative modular exponentiation (`O(B)`) |
+| [The Deep Space Relay Binary Power Engine](../../challenges/day-028/02-the-deep-space-relay-binary-power-engine/1-question.md) | Day 28 · Binary exponentiation (`O(log B)`) |
 
 ## Concepts to explore
 
