@@ -20,6 +20,8 @@ Divisibility, parity, primes, factors, greatest common divisor, least common mul
 | [The Global Data Pulse Overflow Guard](../../challenges/day-024/02-global-data-pulse-overflow-guard/1-question.md) | Day 24 · 64-bit `long` LCM with pre-multiplication overflow check |
 | [The Volcanic Sample Prime Signature](../../challenges/day-025/01-volcanic-sample-prime-signature/1-question.md) | Day 25 · Prime factorization with multiplicity in `O(√N)` |
 | [The Deep-Sea Reactor's Largest Prime Core](../../challenges/day-025/02-deep-sea-reactor-largest-prime-core/1-question.md) | Day 25 · Largest prime factor via trial division |
+| [The Lighthouse Ledger Perfect Number Audit](../../challenges/day-026/01-the-lighthouse-ledger-perfect-number-audit/1-question.md) | Day 26 · Proper-divisor sum and perfect number check (`O(√N)`) |
+| [The Archive of Balanced Numbers Range Sieve](../../challenges/day-026/02-archive-of-balanced-numbers-range-sieve/1-question.md) | Day 26 · Range divisor-sum sieve (`O(R log R)`) |
 
 ## Concepts to explore
 
