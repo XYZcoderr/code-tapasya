@@ -1,0 +1,13 @@
+day: 21
+topic: Prime numbers
+problem_number: 1
+title: "The Observatory's Signal Purity Test"
+difficulty: Beginner
+concepts:
+  - prime number definition
+  - divisibility
+  - loop boundaries
+  - early termination
+input_type: single integer
+output_type: classification
+java_version: 8+

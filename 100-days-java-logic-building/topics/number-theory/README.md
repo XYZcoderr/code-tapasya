@@ -10,6 +10,8 @@ Divisibility, parity, primes, factors, greatest common divisor, least common mul
 | [The Calendar Cartographer's Ledger](../../challenges/day-002/problem-02-calendar-cartographers-ledger/1-question.md) | Day 02 · Counting years using a divisibility rule |
 | [The Signal Engineer's Compatibility Test](../../challenges/day-003/problem-01-signal-engineers-compatibility-test/1-question.md) | Day 03 · Divisibility by every listed value |
 | [The Greenhouse's Harvest Selection](../../challenges/day-003/problem-02-greenhouses-harvest-selection/1-question.md) | Day 03 · Common multiples in an inclusive range |
+| [The Observatory Signal Purity Test](../../challenges/day-021/01-observatory-signal-purity-test/1-question.md) | Day 21 · Primality testing and `O(√N)` divisor search |
+| [The Underground Tunnel Factor Hunt](../../challenges/day-021/02-underground-tunnel-factor-hunt/1-question.md) | Day 21 · Prime/composite classification and factor-pair extraction |
 
 ## Concepts to explore
 

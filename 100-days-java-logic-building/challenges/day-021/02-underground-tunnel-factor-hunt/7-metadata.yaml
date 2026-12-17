@@ -1,0 +1,14 @@
+day: 21
+topic: Prime numbers
+problem_number: 2
+title: "The Underground Tunnel Factor Hunt"
+difficulty: Beginner to Intermediate
+concepts:
+  - prime and composite classification
+  - factor pairs
+  - square-root optimization
+  - proof by contradiction
+  - integer-safe loop condition
+input_type: single integer
+output_type: classification and optional factor pair
+java_version: 8+
