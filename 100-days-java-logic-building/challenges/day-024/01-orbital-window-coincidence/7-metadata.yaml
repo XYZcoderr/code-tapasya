@@ -1,0 +1,14 @@
+day: 24
+topic: Least common multiple
+problem_number: 1
+title: "The Orbital Window Coincidence"
+difficulty: Beginner to Intermediate
+concepts:
+  - least common multiple
+  - greatest common divisor relationship
+  - Euclid's algorithm reuse
+  - periodic events
+  - 64-bit arithmetic
+input_type: two positive 32-bit integers
+output_type: one 64-bit integer
+java_version: 8+
