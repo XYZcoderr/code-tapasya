@@ -1,0 +1,14 @@
+day: 23
+topic: Greatest common divisor
+problem_number: 1
+title: "The Rescue Beacon Synchronization"
+difficulty: Beginner to Intermediate
+concepts:
+  - greatest common divisor
+  - Euclid's algorithm
+  - remainder operation
+  - mathematical invariant
+  - iterative algorithm
+input_type: two positive integers
+output_type: one integer
+java_version: 8+

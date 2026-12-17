@@ -1,0 +1,14 @@
+day: 23
+topic: Greatest common divisor
+problem_number: 2
+title: "The Ceramic Tile Cutting Optimizer"
+difficulty: Beginner to Intermediate
+concepts:
+  - greatest common divisor
+  - Euclid's algorithm
+  - common divisors in optimization
+  - exact integer division
+  - applying a mathematical result
+input_type: two positive integers
+output_type: three integers
+java_version: 8+

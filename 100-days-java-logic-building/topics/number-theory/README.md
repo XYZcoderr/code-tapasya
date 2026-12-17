@@ -14,6 +14,8 @@ Divisibility, parity, primes, factors, greatest common divisor, least common mul
 | [The Underground Tunnel Factor Hunt](../../challenges/day-021/02-underground-tunnel-factor-hunt/1-question.md) | Day 21 · Prime/composite classification and factor-pair extraction |
 | [The Tidal Observatory Array Layouts](../../challenges/day-022/01-tidal-observatory-array-layouts/1-question.md) | Day 22 · Sorted divisor enumeration in `O(√N)` time, `O(1)` space |
 | [The Archive Vault Block Count](../../challenges/day-022/02-archive-vault-block-count/1-question.md) | Day 22 · Divisor counting via factor pairs |
+| [The Rescue Beacon Synchronization](../../challenges/day-023/01-rescue-beacon-synchronization/1-question.md) | Day 23 · Euclidean algorithm for GCD |
+| [The Ceramic Tile Cutting Optimizer](../../challenges/day-023/02-ceramic-tile-cutting-optimizer/1-question.md) | Day 23 · GCD applied to grid tiling |
 
 ## Concepts to explore
 
