@@ -1,0 +1,15 @@
+day: 25
+topic: Prime factorization
+problem_number: 2
+title: "The Deep-Sea Reactor's Largest Prime Core"
+difficulty: Intermediate
+concepts:
+  - largest prime factor
+  - factor stripping
+  - repeated division
+  - square-root boundary
+  - constant auxiliary space
+  - greedy tracking of maximum
+input_type: one integer greater than or equal to 2
+output_type: largest prime factor
+java_version: 8+

@@ -1,0 +1,15 @@
+day: 25
+topic: Prime factorization
+problem_number: 1
+title: "The Volcanic Sample's Prime Signature"
+difficulty: Intermediate
+concepts:
+  - prime factorization
+  - repeated prime factors
+  - trial division
+  - square-root boundary
+  - streaming output
+  - Fundamental Theorem of Arithmetic
+input_type: one integer greater than or equal to 2
+output_type: prime factors in non-decreasing order
+java_version: 8+

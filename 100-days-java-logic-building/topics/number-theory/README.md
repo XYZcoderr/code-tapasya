@@ -18,6 +18,8 @@ Divisibility, parity, primes, factors, greatest common divisor, least common mul
 | [The Ceramic Tile Cutting Optimizer](../../challenges/day-023/02-ceramic-tile-cutting-optimizer/1-question.md) | Day 23 · GCD applied to grid tiling |
 | [The Orbital Window Coincidence](../../challenges/day-024/01-orbital-window-coincidence/1-question.md) | Day 24 · LCM via GCD with divide-before-multiply |
 | [The Global Data Pulse Overflow Guard](../../challenges/day-024/02-global-data-pulse-overflow-guard/1-question.md) | Day 24 · 64-bit `long` LCM with pre-multiplication overflow check |
+| [The Volcanic Sample Prime Signature](../../challenges/day-025/01-volcanic-sample-prime-signature/1-question.md) | Day 25 · Prime factorization with multiplicity in `O(√N)` |
+| [The Deep-Sea Reactor's Largest Prime Core](../../challenges/day-025/02-deep-sea-reactor-largest-prime-core/1-question.md) | Day 25 · Largest prime factor via trial division |
 
 ## Concepts to explore
 
