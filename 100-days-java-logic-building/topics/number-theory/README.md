@@ -26,6 +26,8 @@ Divisibility, parity, primes, factors, greatest common divisor, least common mul
 | [The Planetarium Armstrong Discovery Range](../../challenges/day-027/02-the-planetarium-armstrong-discovery-range/1-question.md) | Day 27 · Range scan for Armstrong numbers |
 | [The Quantum Vault Power Signature Decoder](../../challenges/day-028/01-the-quantum-vault-power-signature-decoder/1-question.md) | Day 28 · Iterative modular exponentiation (`O(B)`) |
 | [The Deep Space Relay Binary Power Engine](../../challenges/day-028/02-the-deep-space-relay-binary-power-engine/1-question.md) | Day 28 · Binary exponentiation (`O(log B)`) |
+| [The Navigation Beacon Coprimality Check](../../challenges/day-29/01-the-navigation-beacon-coprimality-check/1-question.md) | Day 29 · Coprimality check via `gcd(a, b) == 1` |
+| [The Forest Canopy Coprime Population](../../challenges/day-29/02-the-forest-canopy-coprime-population/1-question.md) | Day 29 · Counting coprime integers in `[left, right]` |
 
 ## Concepts to explore
 

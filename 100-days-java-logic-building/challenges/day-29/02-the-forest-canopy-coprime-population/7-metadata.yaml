@@ -1,0 +1,14 @@
+day: 29
+topic: Coprimality
+problem_number: 2
+title: "The Forest Canopy: Coprime Population Count"
+difficulty: Intermediate to Advanced
+concepts:
+  - coprimality
+  - greatest common divisor
+  - Euclidean algorithm
+  - divisibility
+  - inclusive range counting
+input_type: range L, R and reference K
+output_type: count of coprime candidates
+java_version: 8+

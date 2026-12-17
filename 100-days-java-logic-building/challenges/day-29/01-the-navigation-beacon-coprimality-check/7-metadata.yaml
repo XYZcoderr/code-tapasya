@@ -1,0 +1,14 @@
+day: 29
+topic: Coprimality
+problem_number: 1
+title: "The Navigation Beacon: Coprimality Check"
+difficulty: Intermediate
+concepts:
+  - coprimality
+  - greatest common divisor
+  - Euclidean algorithm
+  - divisibility
+  - single-pair classification
+input_type: two positive integers A and B
+output_type: COPRIME or NOT COPRIME
+java_version: 8+
