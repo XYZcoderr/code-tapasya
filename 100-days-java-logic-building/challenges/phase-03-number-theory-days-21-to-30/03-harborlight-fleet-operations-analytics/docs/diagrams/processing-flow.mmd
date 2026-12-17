@@ -1,0 +1,15 @@
+flowchart TD
+    A[Read day count and threshold] --> B{Valid header?}
+    B -- No --> X[Print invalid input]
+    B -- Yes --> C[Initialize counters and aggregates]
+    C --> D{More days?}
+    D -- No --> E[Calculate average]
+    E --> F[Print summary]
+    D -- Yes --> G[Read daily count]
+    G --> H{Reading non-negative?}
+    H -- No --> X
+    H -- Yes --> I[Update running total]
+    I --> J[Update threshold and zero counters]
+    J --> K[Update minimum and maximum]
+    K --> L[Print daily running total]
+    L --> D

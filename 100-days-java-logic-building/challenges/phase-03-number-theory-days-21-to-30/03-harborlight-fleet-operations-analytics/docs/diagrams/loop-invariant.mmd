@@ -1,0 +1,8 @@
+flowchart TD
+    A[Before first iteration: no readings processed] --> B[Read next reading]
+    B --> C[Update total and counters]
+    C --> D[Update minimum and maximum]
+    D --> E[Invariant holds for all readings processed so far]
+    E --> F{More readings?}
+    F -- Yes --> B
+    F -- No --> G[Final state summarizes the full input]
