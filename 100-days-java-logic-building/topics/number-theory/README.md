@@ -22,6 +22,8 @@ Divisibility, parity, primes, factors, greatest common divisor, least common mul
 | [The Deep-Sea Reactor's Largest Prime Core](../../challenges/day-025/02-deep-sea-reactor-largest-prime-core/1-question.md) | Day 25 · Largest prime factor via trial division |
 | [The Lighthouse Ledger Perfect Number Audit](../../challenges/day-026/01-the-lighthouse-ledger-perfect-number-audit/1-question.md) | Day 26 · Proper-divisor sum and perfect number check (`O(√N)`) |
 | [The Archive of Balanced Numbers Range Sieve](../../challenges/day-026/02-archive-of-balanced-numbers-range-sieve/1-question.md) | Day 26 · Range divisor-sum sieve (`O(R log R)`) |
+| [The Museum of Self-Describing Numbers](../../challenges/day-027/01-the-museum-of-self-describing-numbers/1-question.md) | Day 27 · Armstrong number check with integer powers |
+| [The Planetarium Armstrong Discovery Range](../../challenges/day-027/02-the-planetarium-armstrong-discovery-range/1-question.md) | Day 27 · Range scan for Armstrong numbers |
 
 ## Concepts to explore
 

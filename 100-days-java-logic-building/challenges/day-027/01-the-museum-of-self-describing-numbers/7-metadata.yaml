@@ -1,0 +1,15 @@
+day: 27
+topic: Digit properties
+problem_number: 1
+title: "The Museum of Self-Describing Numbers"
+difficulty: Intermediate
+concepts:
+  - Armstrong numbers
+  - digit counting
+  - digit extraction
+  - digit-count-dependent exponent
+  - integer exponentiation
+  - long accumulation
+input_type: one non-negative integer
+output_type: ARMSTRONG or NOT ARMSTRONG
+java_version: 8+
