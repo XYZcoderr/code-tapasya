@@ -12,6 +12,8 @@ Divisibility, parity, primes, factors, greatest common divisor, least common mul
 | [The Greenhouse's Harvest Selection](../../challenges/day-003/problem-02-greenhouses-harvest-selection/1-question.md) | Day 03 · Common multiples in an inclusive range |
 | [The Observatory Signal Purity Test](../../challenges/day-021/01-observatory-signal-purity-test/1-question.md) | Day 21 · Primality testing and `O(√N)` divisor search |
 | [The Underground Tunnel Factor Hunt](../../challenges/day-021/02-underground-tunnel-factor-hunt/1-question.md) | Day 21 · Prime/composite classification and factor-pair extraction |
+| [The Tidal Observatory Array Layouts](../../challenges/day-022/01-tidal-observatory-array-layouts/1-question.md) | Day 22 · Sorted divisor enumeration in `O(√N)` time, `O(1)` space |
+| [The Archive Vault Block Count](../../challenges/day-022/02-archive-vault-block-count/1-question.md) | Day 22 · Divisor counting via factor pairs |
 
 ## Concepts to explore
 
