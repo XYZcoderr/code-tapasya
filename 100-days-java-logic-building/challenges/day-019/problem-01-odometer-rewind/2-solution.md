@@ -28,34 +28,41 @@ Negative numbers work with the same operations. Java gives a signed remainder: `
 ## Java implementation
 
 ```java
+
 import java.util.Scanner;
 
 public class Main {
+
     public static void main(String[] args) {
+
         Scanner scanner = new Scanner(System.in);
+
         int number = scanner.nextInt();
-        int reversed = 0;
-        boolean overflow = false;
 
+        long reverse = 0;
+
+
+        // Reverse the digits
         while (number != 0) {
-            int digit = number % 10;
 
-            if (reversed > Integer.MAX_VALUE / 10
-                    || (reversed == Integer.MAX_VALUE / 10 && digit > 7)
-                    || reversed < Integer.MIN_VALUE / 10
-                    || (reversed == Integer.MIN_VALUE / 10 && digit < -8)) {
-                overflow = true;
-                break;
-            }
+            int lastDigit = number % 10;
 
-            reversed = reversed * 10 + digit;
+            reverse = reverse * 10 + lastDigit;
+
             number = number / 10;
         }
 
-        System.out.println(overflow ? "OVERFLOW" : reversed);
+        // Check whether the reversed number fits in int range
+        if (reverse < Integer.MIN_VALUE || reverse > Integer.MAX_VALUE) {
+            System.out.println("OVERFLOW");
+        } else {
+            System.out.println(reverse);
+        }
+
         scanner.close();
     }
 }
+
 ```
 
 ## Why the overflow check works
