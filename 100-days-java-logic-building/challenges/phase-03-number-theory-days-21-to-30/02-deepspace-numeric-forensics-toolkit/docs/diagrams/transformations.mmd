@@ -1,0 +1,13 @@
+flowchart TD
+    A[Input integer] --> B[Validate 32-bit range]
+    B --> C[Compute magnitude]
+    C --> D[Count digits]
+    C --> E[Sum digits]
+    C --> F[Reverse digits]
+    F --> G[Palindrome comparison]
+    E --> H{Sum has more than one digit?}
+    H -- Yes --> I[Sum its digits again]
+    I --> H
+    H -- No --> J[Report results]
+    D --> J
+    G --> J

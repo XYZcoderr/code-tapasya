@@ -1,0 +1,15 @@
+day: 26
+topic: Perfect and special numbers
+problem_number: 2
+title: "The Archive of Balanced Numbers"
+difficulty: Intermediate to Advanced
+concepts:
+  - perfect numbers in a range
+  - divisor-sum sieve
+  - shared preprocessing
+  - harmonic-series complexity
+  - inclusive range scanning
+  - long array accumulation
+input_type: inclusive integer range L and R
+output_type: ascending perfect numbers or NONE
+java_version: 8+

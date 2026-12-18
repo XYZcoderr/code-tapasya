@@ -1,0 +1,15 @@
+day: 24
+topic: Least common multiple
+problem_number: 2
+title: "The Global Data Pulse Overflow Guard"
+difficulty: Intermediate
+concepts:
+  - least common multiple
+  - greatest common divisor relationship
+  - 64-bit integer boundaries
+  - checked multiplication
+  - overflow detection before multiplication
+  - robust numeric programming
+input_type: two positive signed 64-bit integers
+output_type: 64-bit integer or OVERFLOW
+java_version: 8+

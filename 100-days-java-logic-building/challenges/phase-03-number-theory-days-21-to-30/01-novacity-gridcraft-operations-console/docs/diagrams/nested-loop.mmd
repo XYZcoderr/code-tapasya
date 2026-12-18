@@ -1,0 +1,11 @@
+flowchart TD
+    A[Start row loop] --> B{More rows?}
+    B -- No --> Z[Finish grid]
+    B -- Yes --> C[Select current row]
+    C --> D[Start column loop]
+    D --> E{More columns?}
+    E -- Yes --> F[Evaluate row-column rule]
+    F --> G[Print current cell]
+    G --> D
+    E -- No --> H[Print newline]
+    H --> B

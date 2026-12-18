@@ -1,0 +1,7 @@
+flowchart TD
+    A[Start with positive magnitude] --> B{Number greater than zero?}
+    B -- No --> Z[Finish]
+    B -- Yes --> C[Digit = number mod 10]
+    C --> D[Process digit]
+    D --> E[Number = number divided by 10]
+    E --> B

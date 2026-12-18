@@ -1,0 +1,15 @@
+day: 28
+topic: Modular arithmetic
+problem_number: 1
+title: "The Quantum Vault: Power Signature Decoder"
+difficulty: Intermediate
+concepts:
+  - modular arithmetic
+  - modular reduction
+  - repeated multiplication
+  - multiplicative identity
+  - long integer multiplication
+  - linear time complexity
+input_type: three integers A, B, M
+output_type: (A^B) mod M
+java_version: 8+

@@ -1,0 +1,15 @@
+day: 22
+topic: Divisor enumeration
+problem_number: 1
+title: "The Tidal Observatory's Array Layouts"
+difficulty: Beginner to Intermediate
+concepts:
+  - positive divisors
+  - factor pairs
+  - square-root boundary
+  - ordered enumeration
+  - two-pass traversal
+  - constant auxiliary space
+input_type: single positive integer
+output_type: ordered divisor sequence
+java_version: 8+

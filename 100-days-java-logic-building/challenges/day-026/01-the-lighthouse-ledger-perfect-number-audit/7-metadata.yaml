@@ -1,0 +1,15 @@
+day: 26
+topic: Perfect and special numbers
+problem_number: 1
+title: "The Lighthouse Ledger: Perfect Number Audit"
+difficulty: Intermediate
+concepts:
+  - perfect numbers
+  - proper divisors
+  - divisor pairs
+  - square-root enumeration
+  - avoiding double counting
+  - long integer accumulation
+input_type: one positive integer
+output_type: PERFECT or NOT PERFECT
+java_version: 8+

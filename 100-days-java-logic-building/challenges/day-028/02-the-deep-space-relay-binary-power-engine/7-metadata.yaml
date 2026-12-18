@@ -1,0 +1,15 @@
+day: 28
+topic: Modular arithmetic
+problem_number: 2
+title: "The Deep-Space Relay: Binary Power Engine"
+difficulty: Advanced
+concepts:
+  - modular arithmetic
+  - modular reduction
+  - binary exponentiation
+  - multiplicative identity
+  - long integer multiplication
+  - logarithmic time complexity
+input_type: three integers A, B, M
+output_type: (A^B) mod M
+java_version: 8+

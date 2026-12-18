@@ -1,0 +1,15 @@
+day: 27
+topic: Digit properties
+problem_number: 2
+title: "The Planetarium's Armstrong Discovery Range"
+difficulty: Intermediate to Advanced
+concepts:
+  - Armstrong numbers in a range
+  - digit-count-dependent powers
+  - repeated digit extraction
+  - candidate classification
+  - inclusive range traversal
+  - output formatting
+input_type: inclusive non-negative range L and R
+output_type: ascending Armstrong numbers or NONE
+java_version: 8+
