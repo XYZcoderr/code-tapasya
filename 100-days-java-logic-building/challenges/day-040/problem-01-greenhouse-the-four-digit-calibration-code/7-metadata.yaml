@@ -1,0 +1,43 @@
+day: 40
+phase: 4
+phase_name: "Enumeration: Learn to Explore Possibilities Systematically"
+topic: "Enumeration versus optimization"
+problem_number: 1
+problem_name: "Greenhouse Grid: The Four-Digit Calibration Code"
+folder_name: "problem-01-greenhouse-the-four-digit-calibration-code"
+difficulty: "Intermediate"
+language: "Java"
+input_type: "One target digit sum"
+output_type: "All four-digit numbers with distinct digits, exact digit sum, and divisibility by four"
+constraints:
+  target_sum: "1 through 30"
+  number_length: 4
+  first_digit: "1 through 9"
+  other_digits: "0 through 9"
+  all_digits_distinct: true
+core_concepts:
+  - exhaustive enumeration
+  - mathematical reduction
+  - variable derivation
+  - digit extraction
+  - divisibility by four
+  - search-space comparison
+prerequisite_days:
+  - 18
+  - 28
+  - 39
+learning_objectives:
+  - Build a correct exhaustive baseline.
+  - Derive the final digit from the digit-sum equation.
+  - Reduce the candidate space without losing valid answers.
+  - Prove completeness and uniqueness.
+  - Compare candidate counts between approaches.
+time_complexity: "Baseline: 9000 candidates; reduced: at most 900 prefixes for fixed four-digit input"
+auxiliary_space: "O(1), excluding output"
+tags:
+  - java
+  - enumeration
+  - optimization
+  - search-space
+  - digit-math
+  - constraint-reduction

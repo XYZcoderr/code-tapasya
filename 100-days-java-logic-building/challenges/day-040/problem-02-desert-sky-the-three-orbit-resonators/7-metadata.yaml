@@ -1,0 +1,42 @@
+day: 40
+phase: 4
+phase_name: "Enumeration: Learn to Explore Possibilities Systematically"
+topic: "Enumeration versus optimization"
+problem_number: 2
+problem_name: "Desert Sky Observatory: The Three-Orbit Resonators"
+folder_name: "problem-02-desert-sky-the-three-orbit-resonators"
+difficulty: "Advanced Intermediate"
+language: "Java"
+input_type: "N, required sum P, required square sum Q"
+output_type: "All strictly increasing integer triples satisfying both equations"
+constraints:
+  n_range: "3 through 500"
+  p_range: "3 through 1500"
+  q_range: "3 through 750000"
+  triple_order: "1 <= x < y < z <= N"
+core_concepts:
+  - triple enumeration
+  - variable elimination
+  - algebraic rearrangement
+  - search-space reduction
+  - mathematical filtering
+  - correctness proof
+prerequisite_days:
+  - 33
+  - 39
+  - 40
+learning_objectives:
+  - Build an exhaustive triple-loop baseline.
+  - Derive the third variable from the sum equation.
+  - Reduce the search from cubic to quadratic candidate growth.
+  - Preserve strict ordering and domain constraints.
+  - Prove completeness and uniqueness of the reduced search.
+time_complexity: "O(N^3) baseline; O(N^2) reduced search"
+auxiliary_space: "O(1), excluding output"
+tags:
+  - java
+  - enumeration
+  - optimization
+  - variable-elimination
+  - search-space
+  - algebra
