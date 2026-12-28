@@ -1,0 +1,49 @@
+day: 38
+phase: 4
+phase_name: "Enumeration: Learn to Explore Possibilities Systematically"
+topic: "Counting constrained combinations with pruning"
+problem_number: 2
+problem_name: "Aurora Array: The Exact-Energy Crew"
+folder_name: "problem-02-aurora-array-the-exact-energy-crew"
+difficulty: "Advanced Intermediate"
+language: "Java"
+input_type: "N, K, target sum, followed by N distinct positive integers"
+output_type: "Count of size-K combinations whose sum equals the target"
+constraints:
+  minimum_n: 1
+  maximum_n: 20
+  minimum_k: 0
+  maximum_k: N
+  value_range: "1 through 100"
+  distinct_input_values: true
+  target_range: "0 through 2000"
+  positive_values: true
+core_concepts:
+  - combinations
+  - exact-sum constraint
+  - recursive enumeration
+  - increasing-index search
+  - lower and upper bounds
+  - pruning
+  - counting valid candidates
+prerequisite_days:
+  - 32
+  - 37
+  - 38
+learning_objectives:
+  - Count combinations without printing them.
+  - Track remaining selections and current sum.
+  - Prune branches using minimum and maximum possible completion sums.
+  - Explain why positive sorted values make early termination safe.
+  - Identify assumptions required by an optimization.
+  - Compare exhaustive enumeration with constraint-aware search.
+time_complexity: "O(K * C(N,K)) worst case, plus O(N log N) sorting"
+auxiliary_space: "O(N + K)"
+tags:
+  - java
+  - logic-building
+  - combinations
+  - constrained-search
+  - pruning
+  - branch-and-bound
+  - exact-sum

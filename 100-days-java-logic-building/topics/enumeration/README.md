@@ -18,6 +18,8 @@ Systematically generating and examining candidate values or configurations.
 | [The Glasshouse Architects: The Solar Frame Audit](../../challenges/day-036/problem-02-glasshouse-architects-the-solar-frame-audit/1-question.md) | Day 36 · Pythagorean triples with exact perimeter `P` |
 | [The Aurora Radio: The Six-Tone Sequence](../../challenges/day-037/problem-01-aurora-radio-the-six-tone-sequence/1-question.md) | Day 37 · Lexicographical permutation generation |
 | [The Museum Vault: The Non-Neighboring Code](../../challenges/day-037/problem-02-museum-vault-the-non-neighboring-code/1-question.md) | Day 37 · Constrained permutation counting with pruning |
+| [The Tidepool: The Specimen Selection](../../challenges/day-038/problem-01-tidepool-the-specimen-selection/1-question.md) | Day 38 · Lexicographical `K`-combination generation |
+| [The Aurora Array: The Exact Energy Crew](../../challenges/day-038/problem-02-aurora-array-the-exact-energy-crew/1-question.md) | Day 38 · `K`-combination sum counting with min/max pruning |
 
 ## Concepts to explore
 

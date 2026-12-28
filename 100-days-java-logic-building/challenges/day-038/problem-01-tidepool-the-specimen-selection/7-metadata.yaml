@@ -1,0 +1,43 @@
+day: 38
+phase: 4
+phase_name: "Enumeration: Learn to Explore Possibilities Systematically"
+topic: "Combinations"
+problem_number: 1
+problem_name: "Tidepool Atlas: The Specimen Selection"
+folder_name: "problem-01-tidepool-the-specimen-selection"
+difficulty: "Intermediate"
+language: "Java"
+input_type: "N, K, followed by N distinct integers"
+output_type: "Every size-K combination in lexicographic order"
+constraints:
+  minimum_n: 1
+  maximum_n: 15
+  minimum_k: 0
+  maximum_k: N
+  value_range: "-1000 through 1000"
+  distinct_input_values: true
+core_concepts:
+  - combinations
+  - selection versus arrangement
+  - increasing-index recursion
+  - binomial coefficients
+  - lexicographic generation
+  - recursion
+prerequisite_days:
+  - 32
+  - 37
+learning_objectives:
+  - Distinguish combinations from permutations.
+  - Generate every size-K selection exactly once.
+  - Use increasing indices to avoid order-based duplicates.
+  - Explain the binomial coefficient.
+  - Handle zero-sized and full-sized selections.
+time_complexity: "O(N log N + K * C(N,K)) including sorting and output"
+auxiliary_space: "O(K), excluding output storage"
+tags:
+  - java
+  - logic-building
+  - combinations
+  - recursion
+  - enumeration
+  - binomial-coefficient
