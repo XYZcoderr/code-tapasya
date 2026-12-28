@@ -1,0 +1,44 @@
+day: 32
+phase: 4
+phase_name: "Enumeration: Learn to Explore Possibilities Systematically"
+topic: "Nested enumeration"
+problem_number: 1
+problem_name: "Orbit Rescue: Pair Coordinates for the Last Escape Pod"
+folder_name: "problem-01-orbit-rescue-pair-coordinates"
+difficulty: "Beginner to Intermediate"
+language: "Java"
+input_type: "N, target T, followed by N integer values"
+output_type: "Every zero-based index pair i < j whose values sum to T, in nested-loop order, or -1"
+constraints:
+  minimum_N: 2
+  maximum_N: 2000
+  array_values: "[-1000000000, 1000000000]"
+  target_values: "[-1000000000, 1000000000]"
+  sum_type: "long"
+core_concepts:
+  - nested loops
+  - pair enumeration
+  - zero-based indexing
+  - unordered pair representation
+  - duplicate values versus distinct positions
+  - quadratic time complexity
+prerequisite_days:
+  - 11
+  - 12
+  - 14
+  - 31
+learning_objectives:
+  - Define a candidate as a pair of array positions.
+  - Enumerate each unordered pair exactly once using i < j.
+  - Preserve valid pairs when array values repeat.
+  - Explain the triangular iteration count N * (N - 1) / 2.
+  - Match exhaustive enumeration to a requirement to report all pairs.
+time_complexity: "O(N^2)"
+auxiliary_space: "O(1), excluding input storage and output buffer"
+tags:
+  - java
+  - logic-building
+  - nested-loops
+  - pair-sum
+  - enumeration
+  - arrays

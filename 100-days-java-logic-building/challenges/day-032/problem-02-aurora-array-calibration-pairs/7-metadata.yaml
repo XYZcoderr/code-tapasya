@@ -1,0 +1,48 @@
+day: 32
+phase: 4
+phase_name: "Enumeration: Learn to Explore Possibilities Systematically"
+topic: "Nested enumeration with duplicate suppression"
+problem_number: 2
+problem_name: "Aurora Array: Calibration Pairs Without Echoes"
+folder_name: "problem-02-aurora-array-calibration-pairs"
+difficulty: "Intermediate"
+language: "Java"
+input_type: "N, target T, followed by N integer values"
+output_type: "Every distinct unordered value pair a <= b whose sum is T and whose required occurrences exist, in lexicographic order, or -1"
+constraints:
+  minimum_N: 2
+  maximum_N: 5000
+  array_values: "[-1000000000, 1000000000]"
+  target_values: "[-1000000000, 1000000000]"
+  sum_type: "long"
+core_concepts:
+  - nested enumeration
+  - sorting
+  - duplicate suppression
+  - unordered value pairs
+  - frequency requirements
+  - monotonicity
+  - early termination
+  - quadratic time complexity
+prerequisite_days:
+  - 11
+  - 12
+  - 31
+  - 32
+learning_objectives:
+  - Distinguish unique value pairs from index pairs.
+  - Sort values to make duplicates adjacent.
+  - Skip repeated first and partner values without losing valid answers.
+  - Enforce that equal-value pairs use two distinct occurrences.
+  - Prove that an early break is safe in a sorted array.
+  - Explain why practical pruning does not remove the quadratic worst-case bound.
+time_complexity: "O(N^2) worst case, including O(N log N) sorting"
+auxiliary_space: "O(1) for enumeration, excluding sorting implementation details and output storage"
+tags:
+  - java
+  - logic-building
+  - nested-loops
+  - pair-sum
+  - duplicate-suppression
+  - sorting
+  - search-pruning

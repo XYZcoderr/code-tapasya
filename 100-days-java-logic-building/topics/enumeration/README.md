@@ -6,7 +6,8 @@ Systematically generating and examining candidate values or configurations.
 
 | Problem | Day / note |
 |---|---|
-| No published problems yet | — |
+| [The Orbit Rescue Pair Coordinates](../../challenges/day-032/problem-01-orbit-rescue-pair-coordinates/1-question.md) | Day 32 · Nested index-pair enumeration (`i < j`) |
+| [The Aurora Array Calibration Pairs](../../challenges/day-032/problem-02-aurora-array-calibration-pairs/1-question.md) | Day 32 · Sorted unique value-pair enumeration |
 
 ## Concepts to explore
 
