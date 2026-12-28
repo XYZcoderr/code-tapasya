@@ -1,0 +1,42 @@
+day: 31
+phase: 4
+phase_name: "Enumeration: Learn to Explore Possibilities Systematically"
+topic: "Range enumeration"
+problem_number: 1
+problem_name: "The Lighthouse Cipher: Hunt for Two-Way Signal Numbers"
+folder_name: "problem-01-lighthouse-cipher-emirp-signals"
+difficulty: "Beginner to Intermediate"
+language: "Java"
+input_type: "Two integers L and R"
+output_type: "All Emirp numbers in the inclusive interval, in increasing order, or -1"
+constraints:
+  minimum_L: 1
+  maximum_R: 1000000
+  inclusive_range: true
+core_concepts:
+  - range enumeration
+  - candidate validation
+  - prime numbers
+  - digit reversal
+  - Boolean conjunction
+  - early rejection
+prerequisite_days:
+  - 11
+  - 18
+  - 19
+  - 21
+learning_objectives:
+  - Visit every integer in an inclusive interval exactly once.
+  - Apply multiple mathematical predicates to each candidate.
+  - Reuse primality and digit-reversal logic inside an enumeration process.
+  - Explain soundness and completeness of an exhaustive scan.
+  - Analyse the cost of candidate generation separately from candidate validation.
+time_complexity: "O(N * (sqrt(M) + D)); N is interval size, M is the largest tested value, D is digit count"
+auxiliary_space: "O(1), excluding output storage"
+tags:
+  - java
+  - logic-building
+  - enumeration
+  - number-theory
+  - emirp
+  - range-search

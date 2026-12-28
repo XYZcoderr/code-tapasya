@@ -1,0 +1,43 @@
+day: 31
+phase: 4
+phase_name: "Enumeration: Learn to Explore Possibilities Systematically"
+topic: "Range enumeration with mathematical pruning"
+problem_number: 2
+problem_name: "Arctic Specimen Vault: The Square-Root Triage"
+folder_name: "problem-02-arctic-specimen-square-triage"
+difficulty: "Intermediate"
+language: "Java"
+input_type: "Two integers L and R"
+output_type: "All perfect squares in the inclusive interval whose digit sum is divisible by 3, in increasing order, or -1"
+constraints:
+  minimum_L: 1
+  maximum_R: 1000000000000
+  inclusive_range: true
+core_concepts:
+  - range enumeration
+  - search-space reduction
+  - perfect squares
+  - divisibility by 3
+  - digit-sum divisibility rule
+  - integer square-root boundaries
+  - loop invariants
+prerequisite_days:
+  - 11
+  - 18
+  - 22
+  - 24
+learning_objectives:
+  - Transform a value interval into an integer-root interval.
+  - Derive a necessary condition that eliminates impossible candidates.
+  - Prove that every qualifying square has a root divisible by 3.
+  - Enumerate only eligible roots without missing valid answers.
+  - Use careful integer boundary calculations.
+time_complexity: "O(K), where K is the number of roots divisible by 3 between ceil(sqrt(L)) and floor(sqrt(R))"
+auxiliary_space: "O(1), excluding output storage"
+tags:
+  - java
+  - logic-building
+  - enumeration
+  - search-pruning
+  - number-theory
+  - perfect-squares
