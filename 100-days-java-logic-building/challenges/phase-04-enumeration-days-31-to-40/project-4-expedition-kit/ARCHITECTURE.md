@@ -4,7 +4,7 @@
 flowchart TD
     A([Start]) --> B[/Read N, target, weights/]
     B --> C[Initialize empty selection]
-    C --> D[Search(index, currentSum)]
+    C --> D["Search(index, currentSum)"]
     D --> E{currentSum = target?}
     E -- Yes --> F[Emit current selection]
     E -- No --> G{index = N?}

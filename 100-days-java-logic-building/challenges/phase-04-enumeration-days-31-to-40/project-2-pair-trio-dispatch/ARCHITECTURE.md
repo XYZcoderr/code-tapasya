@@ -8,7 +8,7 @@ flowchart TD
     C -- Yes --> D{Mode}
     D -- PAIR --> E[Enumerate i from 0 to N-1]
     E --> F[Enumerate j from i+1 to N-1]
-    F --> G{weights[i] + weights[j] = target?}
+    F --> G{"weights[i] + weights[j] = target?"}
     G -- Yes --> H[Emit index pair]
     G -- No --> I[Continue]
     D -- TRIO --> J[Enumerate i, j, k with i < j < k]
