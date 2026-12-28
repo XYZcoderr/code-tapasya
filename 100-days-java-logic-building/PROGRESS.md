@@ -15,15 +15,15 @@ Legend:
 | 02 | Multiple conditions and range counting | [x] The Skywatcher's Missing Day | [x] The Calendar Cartographer's Ledger | Published |
 | 03 | Divisibility and common multiples | [x] The Signal Engineer's Compatibility Test | [x] The Greenhouse's Harvest Selection | Published |
 | 04 | Comparison logic | [x] The Twin Engines' Performance Trial | [x] The Championship Scoreboard | Published |
-| 05 | Boolean reasoning | [ ] | [ ] | Not started |
-| 06 | Boundary conditions | [ ] | [ ] | Not started |
-| 07 | Piecewise logic | [ ] | [ ] | Not started |
-| 08 | Logical classification | [ ] | [ ] | Not started |
-| 09 | Decision trees | [ ] | [ ] | Not started |
-| 10 | Combined reasoning | [ ] | [ ] | Not started |
-| 11–20 | Loops and pattern intelligence | [ ] | [ ] | Not started |
-| 21–30 | Number theory | [ ] | [ ] | Not started |
-| 31–40 | Enumeration and search | [ ] | [ ] | Not started |
+| 05 | Boolean reasoning | [x] The Lighthouse's Storm-Signal Console | [x] The Clockwork Citadel's Three-Gate Protocol | Published |
+| 06 | Boundary conditions | [x] The Aurora Rescue Drone's Launch Check | [x] The Midnight Museum's Entry Window | Published |
+| 07 | Piecewise logic | [x] The Skyrail Courier Guild's Cargo Insurance | [x] The Undersea City's Water Conservation Bill | Published |
+| 08 | Logical classification | [x] The Asteria Observatory's Signal Classification | [x] The Kingdom of Veloria's Citizen Records | Published |
+| 09 | Decision trees | [x] The Moonbase Rover's Mission Decision Tree | [x] The Skyport's Autonomous Baggage Routing System | Published |
+| 10 | Combined reasoning | [x] The Orion Relief Network's Emergency Dispatch | [x] The Aurora City's Smart Transit Fare Calculator | Published |
+| 11–20 | Loops and pattern intelligence | [x] Phase 2 problems (Days 11–20) | [x] Phase 2 capstones | Published |
+| 21–30 | Number theory | [x] Phase 3 problems (Days 21–30) | [x] Phase 3 capstones | Published |
+| 31–40 | Enumeration and search | [x] Phase 4 problems (Days 31–40) | [x] Phase 4 capstones (4 projects) | Published |
 | 41–50 | Mathematical problem solving | [ ] | [ ] | Not started |
 | 51–60 | Simulation and state | [ ] | [ ] | Not started |
 | 61–70 | Combinatorics and counting | [ ] | [ ] | Not started |
@@ -35,9 +35,9 @@ Legend:
 
 Update these numbers when problems are actually published and reviewed.
 
-- Days published: 4 / 100
-- Problems published: 8 / 200
-- Problems reviewed: 8 / 200
-- Current active day: Day 04
+- Days published: 40 / 100
+- Problems published: 80 / 200
+- Problems reviewed: 80 / 200
+- Current active day: Day 40
 
-> Day 01 through Day 04 have been reviewed. Day 04's two Java programs compile successfully and pass all 24 documented test cases.
+> Days 01 through 40 (Phases 1–4) and their capstone projects have been published and audited.

@@ -80,8 +80,8 @@ flowchart TD
  B -->|Yes| C{Units <= 100?}
  C -->|Yes| D[Energy = units * 3]
  C -->|No| E{Units <= 300?}
- E -->|Yes| F[Energy = 100*3 + (units-100)*5]
- E -->|No| G[Energy = 100*3 + 200*5 + (units-300)*7]
+ E -->|Yes| F["Energy = 100*3 + (units-100)*5"]
+ E -->|No| G["Energy = 100*3 + 200*5 + (units-300)*7"]
  D --> H[Add service charge]
  F --> H
  G --> H

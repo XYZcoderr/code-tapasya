@@ -38,7 +38,7 @@ flowchart TD
 ## Checkerboard rule
 ```mermaid
 flowchart TD
- A[Visit coordinate] --> B{(row + column) % 2 == 0?}
+ A[Visit coordinate] --> B{"(row + column) % 2 == 0?"}
  B -->|Yes| C[Print X]
  B -->|No| D[Print O]
  C --> E[Next column]
