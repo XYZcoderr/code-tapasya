@@ -1,0 +1,57 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        int length = scanner.nextInt();
+        int count = scanner.nextInt();
+        long divisor = scanner.nextLong();
+
+        boolean[] allowed = new boolean[10];
+
+        for (int i = 0; i < count; i++) {
+            int digit = scanner.nextInt();
+            allowed[digit] = true;
+        }
+
+        long start = length == 1 ? 0 : powerOfTen(length - 1);
+        long end = powerOfTen(length) - 1;
+
+        long validCount = 0;
+
+        for (long candidate = start; candidate <= end; candidate++) {
+            long remaining = candidate;
+            boolean validDigits = true;
+
+            do {
+                int digit = (int) (remaining % 10);
+
+                if (!allowed[digit]) {
+                    validDigits = false;
+                    break;
+                }
+
+                remaining /= 10;
+            } while (remaining > 0);
+
+            if (validDigits && candidate % divisor == 0) {
+                validCount++;
+            }
+        }
+
+        System.out.println(validCount);
+
+        scanner.close();
+    }
+
+    private static long powerOfTen(int exponent) {
+        long result = 1;
+
+        for (int i = 0; i < exponent; i++) {
+            result *= 10;
+        }
+
+        return result;
+    }
+}

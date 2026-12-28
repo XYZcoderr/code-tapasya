@@ -1,0 +1,46 @@
+day: 34
+phase: 4
+phase_name: "Enumeration: Learn to Explore Possibilities Systematically"
+topic: "Digit enumeration"
+problem_number: 1
+problem_name: "Metro Code Foundry: The Midnight Number Run"
+folder_name: "problem-01-metro-code-foundry-the-midnight-number-run"
+difficulty: "Intermediate"
+language: "Java"
+input_type: "Required digit length L, count M, then M distinct decimal digits"
+output_type: "Every L-digit integer using only permitted digits, in increasing order, or -1"
+constraints:
+  minimum_length: 1
+  maximum_length: 6
+  minimum_allowed_digits: 1
+  maximum_allowed_digits: 10
+  digit_range: "0 through 9"
+  repetition: "Allowed"
+  leading_zero: "Forbidden for length greater than one; zero is valid for length one"
+core_concepts:
+  - digit enumeration
+  - candidate range
+  - digit extraction
+  - boolean lookup table
+  - early rejection
+  - leading-zero handling
+prerequisite_days:
+  - 11
+  - 12
+  - 18
+  - 31
+learning_objectives:
+  - Define the numeric candidate range for a fixed digit length.
+  - Extract and validate every digit of a candidate.
+  - Use a boolean array for constant-time digit membership.
+  - Handle zero and leading-zero cases correctly.
+  - Explain candidate-space growth.
+time_complexity: "O(C * L), where C is the number of L-digit candidates"
+auxiliary_space: "O(1), excluding output storage"
+tags:
+  - java
+  - logic-building
+  - digit-enumeration
+  - digit-extraction
+  - arrays
+  - loops

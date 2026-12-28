@@ -1,0 +1,47 @@
+day: 34
+phase: 4
+phase_name: "Enumeration: Learn to Explore Possibilities Systematically"
+topic: "Digit enumeration with divisibility constraints"
+problem_number: 2
+problem_name: "Deep-Sea Beacon: The Divisibility Audit"
+folder_name: "problem-02-deep-sea-beacon-the-divisibility-audit"
+difficulty: "Advanced Intermediate"
+language: "Java"
+input_type: "Required digit length L, count M, positive divisor D, then M distinct decimal digits"
+output_type: "Count of L-digit integers using only permitted digits and divisible by D"
+constraints:
+  minimum_length: 1
+  maximum_length: 6
+  minimum_allowed_digits: 1
+  maximum_allowed_digits: 10
+  divisor_range: "[1, 1000000000]"
+  digit_range: "0 through 9"
+  repetition: "Allowed"
+  leading_zero: "Forbidden for length greater than one; zero is valid for length one"
+core_concepts:
+  - digit enumeration
+  - multiple validity predicates
+  - divisibility
+  - remainder operator
+  - counting aggregation
+  - early rejection
+prerequisite_days:
+  - 18
+  - 21
+  - 28
+  - 34
+learning_objectives:
+  - Combine digit membership and divisibility conditions.
+  - Count candidates without storing them.
+  - Handle zero and leading-zero cases correctly.
+  - Explain why candidate enumeration is bounded by the digit length.
+  - Distinguish brute-force enumeration from more advanced digit dynamic programming.
+time_complexity: "O(C * L), where C is the number of L-digit candidates"
+auxiliary_space: "O(1)"
+tags:
+  - java
+  - logic-building
+  - digit-enumeration
+  - divisibility
+  - counting
+  - remainder
