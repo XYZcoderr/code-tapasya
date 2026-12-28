@@ -1,0 +1,45 @@
+day: 37
+phase: 4
+phase_name: "Enumeration: Learn to Explore Possibilities Systematically"
+topic: "Permutations with positional restrictions"
+problem_number: 2
+problem_name: "Museum Vault: The Non-Neighboring Code"
+folder_name: "problem-02-museum-vault-the-non-neighboring-code"
+difficulty: "Advanced Intermediate"
+language: "Java"
+input_type: "N followed by N distinct decimal digits"
+output_type: "Count of permutations in which every adjacent pair has absolute difference other than one"
+constraints:
+  minimum_n: 1
+  maximum_n: 8
+  digit_range: "0 through 9"
+  distinct_input_digits: true
+  leading_zero: "Allowed because output represents a sequence"
+  adjacency_rule: "Absolute difference must not equal one"
+core_concepts:
+  - constrained permutations
+  - recursion
+  - backtracking
+  - positional constraints
+  - early pruning
+  - counting complete solutions
+prerequisite_days:
+  - 32
+  - 33
+  - 34
+  - 37
+learning_objectives:
+  - Generate permutations under a local adjacency constraint.
+  - Validate each new position against its predecessor.
+  - Prune branches as soon as a permanent violation occurs.
+  - Count complete valid arrangements without storing them.
+  - Explain why local checks are sufficient for local constraints.
+time_complexity: "O(N * N!) worst case"
+auxiliary_space: "O(N)"
+tags:
+  - java
+  - logic-building
+  - permutations
+  - constrained-search
+  - backtracking
+  - pruning

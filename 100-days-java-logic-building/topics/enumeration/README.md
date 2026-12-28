@@ -16,6 +16,8 @@ Systematically generating and examining candidate values or configurations.
 | [The Volcanic Sensor Array: The Product Signature Hunt](../../challenges/day-035/problem-02-volcanic-sensor-array-the-product-signature-hunt/1-question.md) | Day 35 · `L`-digit generalized digit-product search |
 | [The Canyon Cartographers: The Right-Angle Expedition](../../challenges/day-036/problem-01-canyon-cartographers-the-right-angle-expedition/1-question.md) | Day 36 · Pythagorean triples with hypotenuse `<= H` |
 | [The Glasshouse Architects: The Solar Frame Audit](../../challenges/day-036/problem-02-glasshouse-architects-the-solar-frame-audit/1-question.md) | Day 36 · Pythagorean triples with exact perimeter `P` |
+| [The Aurora Radio: The Six-Tone Sequence](../../challenges/day-037/problem-01-aurora-radio-the-six-tone-sequence/1-question.md) | Day 37 · Lexicographical permutation generation |
+| [The Museum Vault: The Non-Neighboring Code](../../challenges/day-037/problem-02-museum-vault-the-non-neighboring-code/1-question.md) | Day 37 · Constrained permutation counting with pruning |
 
 ## Concepts to explore
 

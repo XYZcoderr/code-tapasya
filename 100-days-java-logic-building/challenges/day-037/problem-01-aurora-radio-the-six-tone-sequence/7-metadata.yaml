@@ -1,0 +1,45 @@
+day: 37
+phase: 4
+phase_name: "Enumeration: Learn to Explore Possibilities Systematically"
+topic: "Permutations"
+problem_number: 1
+problem_name: "Aurora Radio: The Six-Tone Sequence"
+folder_name: "problem-01-aurora-radio-the-six-tone-sequence"
+difficulty: "Intermediate"
+language: "Java"
+input_type: "N followed by N distinct decimal digits"
+output_type: "Every permutation as a digit sequence in lexicographic order"
+constraints:
+  minimum_n: 1
+  maximum_n: 8
+  digit_range: "0 through 9"
+  distinct_input_digits: true
+  leading_zero: "Allowed because output represents a sequence, not an integer"
+core_concepts:
+  - permutations
+  - recursion
+  - backtracking
+  - used-array state
+  - factorial growth
+  - lexicographic ordering
+prerequisite_days:
+  - 11
+  - 13
+  - 32
+  - 33
+learning_objectives:
+  - Explain why order matters in permutations.
+  - Generate every ordering of distinct digits.
+  - Track selected digits using a used array.
+  - Restore state after recursive exploration.
+  - Prove uniqueness and completeness.
+  - Explain factorial time and output growth.
+time_complexity: "O(N * N!) including output construction"
+auxiliary_space: "O(N), excluding output storage"
+tags:
+  - java
+  - logic-building
+  - permutations
+  - recursion
+  - backtracking
+  - factorial
