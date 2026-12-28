@@ -1,0 +1,44 @@
+day: 36
+phase: 4
+phase_name: "Enumeration: Learn to Explore Possibilities Systematically"
+topic: "Pythagorean relationships"
+problem_number: 1
+problem_name: "Canyon Cartographers: The Right-Angle Expedition"
+folder_name: "problem-01-canyon-cartographers-the-right-angle-expedition"
+difficulty: "Intermediate"
+language: "Java"
+input_type: "Maximum allowed hypotenuse H"
+output_type: "All integer triples a b c with 1 <= a <= b < c <= H and a^2 + b^2 = c^2, or -1"
+constraints:
+  maximum_hypotenuse: 300
+  side_lengths: "Positive integers"
+  primitive_only: false
+  ordering: "a <= b < c"
+core_concepts:
+  - Pythagorean theorem
+  - triple enumeration
+  - nested loops
+  - canonical ordering
+  - exhaustive search
+  - complexity analysis
+prerequisite_days:
+  - 13
+  - 14
+  - 23
+  - 32
+  - 33
+learning_objectives:
+  - Express the Pythagorean relationship as a candidate predicate.
+  - Enumerate all valid triples under a hypotenuse bound.
+  - Avoid duplicate permutations using canonical ordering.
+  - Include both primitive and non-primitive triples.
+  - Prove completeness and uniqueness.
+time_complexity: "O(H^3)"
+auxiliary_space: "O(1), excluding output"
+tags:
+  - java
+  - logic-building
+  - pythagorean-triples
+  - triple-enumeration
+  - nested-loops
+  - mathematics

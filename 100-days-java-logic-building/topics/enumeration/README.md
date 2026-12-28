@@ -14,6 +14,8 @@ Systematically generating and examining candidate values or configurations.
 | [The Deep-Sea Beacon: The Divisibility Audit](../../challenges/day-034/problem-02-deep-sea-beacon-the-divisibility-audit/1-question.md) | Day 34 · Digit-set enumeration with divisibility counting |
 | [The Cycling Velodrome: The Digit-Product Lock](../../challenges/day-035/problem-01-cycling-velodrome-the-digit-product-lock/1-question.md) | Day 35 · Two-digit constrained search (`N = 2 × digitProduct`) |
 | [The Volcanic Sensor Array: The Product Signature Hunt](../../challenges/day-035/problem-02-volcanic-sensor-array-the-product-signature-hunt/1-question.md) | Day 35 · `L`-digit generalized digit-product search |
+| [The Canyon Cartographers: The Right-Angle Expedition](../../challenges/day-036/problem-01-canyon-cartographers-the-right-angle-expedition/1-question.md) | Day 36 · Pythagorean triples with hypotenuse `<= H` |
+| [The Glasshouse Architects: The Solar Frame Audit](../../challenges/day-036/problem-02-glasshouse-architects-the-solar-frame-audit/1-question.md) | Day 36 · Pythagorean triples with exact perimeter `P` |
 
 ## Concepts to explore
 
