@@ -1,0 +1,47 @@
+day: 35
+phase: 4
+phase_name: "Enumeration: Learn to Explore Possibilities Systematically"
+topic: "Generalized constrained search over digit products"
+problem_number: 2
+problem_name: "Volcanic Sensor Array: The Product-Signature Hunt"
+folder_name: "problem-02-volcanic-sensor-array-the-product-signature-hunt"
+difficulty: "Advanced Intermediate"
+language: "Java"
+input_type: "Required digit length L and positive multiplier K"
+output_type: "All L-digit positive integers N satisfying N = K * productOfDigits(N), in increasing order, or -1"
+constraints:
+  minimum_length: 1
+  maximum_length: 6
+  multiplier_range: "[1, 1000]"
+  candidate_range: "10^(L-1) through 10^L - 1"
+  repetition: "Allowed"
+  leading_zero: "Forbidden"
+core_concepts:
+  - constrained search
+  - generalized digit extraction
+  - digit product
+  - mathematical predicates
+  - exhaustive enumeration
+  - search-space bounds
+prerequisite_days:
+  - 18
+  - 21
+  - 31
+  - 34
+  - 35
+learning_objectives:
+  - Generalize a two-digit equation to an arbitrary fixed digit length.
+  - Compute the product of all digits of a candidate.
+  - Use a correct multiplicative identity.
+  - Handle zero digits through the general product rule.
+  - Explain exhaustive-search completeness and complexity.
+  - Identify opportunities for mathematically justified pruning.
+time_complexity: "O(C * L), where C is the number of L-digit candidates"
+auxiliary_space: "O(1)"
+tags:
+  - java
+  - logic-building
+  - constrained-search
+  - digit-product
+  - exhaustive-enumeration
+  - mathematical-reasoning

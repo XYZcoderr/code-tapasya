@@ -1,0 +1,39 @@
+day: 35
+phase: 4
+phase_name: "Enumeration: Learn to Explore Possibilities Systematically"
+topic: "Constrained search"
+problem_number: 1
+problem_name: "Cycling Velodrome: The Digit-Product Lock"
+folder_name: "problem-01-cycling-velodrome-the-digit-product-lock"
+difficulty: "Intermediate"
+language: "Java"
+input_type: "No input"
+output_type: "All two-digit integers satisfying N = 2 * tensDigit * unitsDigit, in increasing order"
+constraints:
+  candidate_range: "[10, 99]"
+  tens_digit: "[1, 9]"
+  units_digit: "[0, 9]"
+core_concepts:
+  - constrained search
+  - exhaustive enumeration
+  - digit extraction
+  - mathematical predicates
+  - boolean search result tracking
+prerequisite_days:
+  - 18
+  - 31
+  - 34
+learning_objectives:
+  - Translate a digit-based rule into an equation.
+  - Define a complete finite candidate space.
+  - Extract positional digits correctly.
+  - Evaluate a candidate against a mathematical predicate.
+  - Explain why exhaustive enumeration is complete.
+time_complexity: "O(1) for the fixed 90-candidate range; O(C) in terms of candidate count"
+auxiliary_space: "O(1)"
+tags:
+  - java
+  - logic-building
+  - constrained-search
+  - digit-equations
+  - exhaustive-enumeration

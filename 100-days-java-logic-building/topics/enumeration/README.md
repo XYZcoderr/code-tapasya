@@ -12,6 +12,8 @@ Systematically generating and examining candidate values or configurations.
 | [The Sahara Water Ration Triple Screen](../../challenges/day-033/problem-02-sahara-water-ration-triple-screen/1-question.md) | Day 33 · Sorted two-pointer triple search with pruning |
 | [The Metro Code Foundry: The Midnight Number Run](../../challenges/day-034/problem-01-metro-code-foundry-the-midnight-number-run/1-question.md) | Day 34 · `L`-digit enumeration from a permitted digit set |
 | [The Deep-Sea Beacon: The Divisibility Audit](../../challenges/day-034/problem-02-deep-sea-beacon-the-divisibility-audit/1-question.md) | Day 34 · Digit-set enumeration with divisibility counting |
+| [The Cycling Velodrome: The Digit-Product Lock](../../challenges/day-035/problem-01-cycling-velodrome-the-digit-product-lock/1-question.md) | Day 35 · Two-digit constrained search (`N = 2 × digitProduct`) |
+| [The Volcanic Sensor Array: The Product Signature Hunt](../../challenges/day-035/problem-02-volcanic-sensor-array-the-product-signature-hunt/1-question.md) | Day 35 · `L`-digit generalized digit-product search |
 
 ## Concepts to explore
 
