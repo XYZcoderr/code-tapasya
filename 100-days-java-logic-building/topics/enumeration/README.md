@@ -20,6 +20,8 @@ Systematically generating and examining candidate values or configurations.
 | [The Museum Vault: The Non-Neighboring Code](../../challenges/day-037/problem-02-museum-vault-the-non-neighboring-code/1-question.md) | Day 37 · Constrained permutation counting with pruning |
 | [The Tidepool: The Specimen Selection](../../challenges/day-038/problem-01-tidepool-the-specimen-selection/1-question.md) | Day 38 · Lexicographical `K`-combination generation |
 | [The Aurora Array: The Exact Energy Crew](../../challenges/day-038/problem-02-aurora-array-the-exact-energy-crew/1-question.md) | Day 38 · `K`-combination sum counting with min/max pruning |
+| [The Coral Reef: The Rescue Supply Combinations](../../challenges/day-039/problem-01-coral-reef-the-rescue-supply-combinations/1-question.md) | Day 39 · Combination sum with unlimited reuse |
+| [The Volcano Watch: The Balanced Field Kit](../../challenges/day-039/problem-02-volcano-watch-the-balanced-field-kit/1-question.md) | Day 39 · Multi-category selection with suffix-bound pruning |
 
 ## Concepts to explore
 

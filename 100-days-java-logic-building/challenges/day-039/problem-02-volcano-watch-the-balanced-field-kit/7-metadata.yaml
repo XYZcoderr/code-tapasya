@@ -1,0 +1,47 @@
+day: 39
+phase: 4
+phase_name: "Enumeration: Learn to Explore Possibilities Systematically"
+topic: "Search with pruning using lower and upper bounds"
+problem_number: 2
+problem_name: "Volcano Watch: The Balanced Field Kit"
+folder_name: "problem-02-volcano-watch-the-balanced-field-kit"
+difficulty: "Advanced Intermediate"
+language: "Java"
+input_type: "Category count, target, then model weights for each category"
+output_type: "All category-ordered selections with exact target sum"
+constraints:
+  category_count: "1 through 8"
+  models_per_category: "1 through 6"
+  weight_range: "1 through 30"
+  target_range: "1 through 200"
+  exactly_one_per_category: true
+  distinct_within_category: true
+core_concepts:
+  - recursive category search
+  - partial solution state
+  - suffix minimum bounds
+  - suffix maximum bounds
+  - safe pruning
+  - lexicographic enumeration
+  - branch and bound foundations
+prerequisite_days:
+  - 32
+  - 38
+  - 39
+learning_objectives:
+  - Enumerate one choice per category.
+  - Precompute minimum and maximum remaining contributions.
+  - Prune a partial selection when the target lies outside the achievable interval.
+  - Explain why interval bounds are necessary but not sufficient.
+  - Keep bounds aligned with unprocessed categories.
+time_complexity: "O(C * product(M_i)) worst case, plus sorting and output"
+auxiliary_space: "O(C + total input size)"
+tags:
+  - java
+  - logic-building
+  - enumeration
+  - search
+  - pruning
+  - lower-bound
+  - upper-bound
+  - branch-and-bound

@@ -1,0 +1,46 @@
+day: 39
+phase: 4
+phase_name: "Enumeration: Learn to Explore Possibilities Systematically"
+topic: "Search with pruning"
+problem_number: 1
+problem_name: "Coral Reef Rescue: The Supply Capsule Combinations"
+folder_name: "problem-01-coral-reef-the-rescue-supply-combinations"
+difficulty: "Intermediate"
+language: "Java"
+input_type: "N, target, followed by N distinct positive integers"
+output_type: "All non-decreasing reusable-value combinations summing to target"
+constraints:
+  minimum_n: 1
+  maximum_n: 10
+  target_range: "1 through 40"
+  candidate_range: "1 through 20"
+  candidate_values_distinct: true
+  candidate_values_positive: true
+  candidate_reuse: "unlimited"
+core_concepts:
+  - combination search
+  - reusable candidates
+  - canonical non-decreasing order
+  - recursion
+  - backtracking
+  - overshoot pruning
+  - safe early termination
+prerequisite_days:
+  - 37
+  - 38
+learning_objectives:
+  - Generate combinations when candidate values can be reused.
+  - Prevent order-based duplicate combinations.
+  - Prove why positive sorted values allow overshoot pruning.
+  - Restore mutable state after recursive exploration.
+  - Distinguish a safe break from a simple candidate rejection.
+time_complexity: "Search-state dependent; exponential/combinatorial in the worst case, plus output cost"
+auxiliary_space: "O(T / min(candidate)) recursion depth, excluding output"
+tags:
+  - java
+  - logic-building
+  - enumeration
+  - combinations
+  - recursion
+  - backtracking
+  - pruning
