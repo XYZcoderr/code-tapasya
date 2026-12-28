@@ -8,6 +8,8 @@ Systematically generating and examining candidate values or configurations.
 |---|---|
 | [The Orbit Rescue Pair Coordinates](../../challenges/day-032/problem-01-orbit-rescue-pair-coordinates/1-question.md) | Day 32 · Nested index-pair enumeration (`i < j`) |
 | [The Aurora Array Calibration Pairs](../../challenges/day-032/problem-02-aurora-array-calibration-pairs/1-question.md) | Day 32 · Sorted unique value-pair enumeration |
+| [The Monsoon Relay Three-Beacon Coordinates](../../challenges/day-033/problem-01-monsoon-relay-three-beacon-coordinates/1-question.md) | Day 33 · Cubic index-triple enumeration (`i < j < k`) |
+| [The Sahara Water Ration Triple Screen](../../challenges/day-033/problem-02-sahara-water-ration-triple-screen/1-question.md) | Day 33 · Sorted two-pointer triple search with pruning |
 
 ## Concepts to explore
 

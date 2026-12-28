@@ -1,0 +1,45 @@
+day: 33
+phase: 4
+phase_name: "Enumeration: Learn to Explore Possibilities Systematically"
+topic: "Triple enumeration with bounds and pruning"
+problem_number: 2
+problem_name: "Sahara Water Ledger: The Three-Tank Ration Screen"
+folder_name: "problem-02-sahara-water-ration-triple-screen"
+difficulty: "Advanced Intermediate"
+language: "Java"
+input_type: "N, target T, followed by N integer values"
+output_type: "Every increasing original index triple whose values sum to T, in lexicographic order, or -1"
+constraints:
+  minimum_N: 3
+  maximum_N: 250
+  array_values: "[-1000000000, 1000000000]"
+  target_values: "[-1000000000, 1000000000]"
+  sum_type: "long"
+core_concepts:
+  - sorting with original indices
+  - fixed-element two-pointer search
+  - lower and upper bounds
+  - safe search pruning
+  - output normalization
+  - lexicographic ordering
+  - output-sensitive complexity
+prerequisite_days:
+  - 31
+  - 32
+  - 33
+learning_objectives:
+  - Preserve original identity while sorting.
+  - Use two pointers to complete a fixed-first-value triple.
+  - Prove lower and upper bound pruning conditions.
+  - Distinguish search order from output order.
+  - Account for the cost of storing and ordering all matching triples.
+time_complexity: "O(N^2 + K log K), where K is the number of valid output triples"
+auxiliary_space: "O(N + K), including sorted records and stored answers"
+tags:
+  - java
+  - logic-building
+  - triple-sum
+  - two-pointers
+  - search-pruning
+  - sorting
+  - enumeration
